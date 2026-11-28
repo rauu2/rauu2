@@ -33,6 +33,11 @@ def _impl_evento(ind_dir: int, divisa: str) -> str:
     return "Si sale ALTO: USD↓ Oro↑ BTC↑"
 
 
+def _agenda_relevante(r: Resultado, minimo: float = 0.15):
+    """Solo eventos con peso real sobre el USD (oculta datos menores de otras divisas)."""
+    return [it for it in r.agenda if it.relevancia >= minimo]
+
+
 def consola(r: Resultado, detalle: int = 5) -> str:
     c = _C
     out = [f"{c['b']}══ ESCÁNER DE SENTIMIENTO USD · ORO · BTC ══{c['r']}  "
@@ -66,7 +71,7 @@ def consola(r: Resultado, detalle: int = 5) -> str:
 
     if r.agenda:
         out += ["", f"{c['b']}▸ Próximos eventos de riesgo{c['r']}"]
-        for it in r.agenda[:10]:
+        for it in _agenda_relevante(r)[:10]:
             ev = it.evento
             estrellas = "★" * ev.impacto + "☆" * (3 - ev.impacto)
             fecha = f"{ev.fecha:%a %d %H:%M}" if ev.fecha else "—"
@@ -159,7 +164,7 @@ def html_reporte(r: Resultado, refresco_seg: int | None = None) -> str:
         f"<td>{_e(it.evento.divisa)}</td><td>{_e(it.evento.titulo)}</td>"
         f"<td class='num'>{_e(it.evento.prevision_txt or '—')}</td><td class='num'>{_e(it.evento.anterior_txt or '—')}</td>"
         f"<td class='sub'>{_e(_impl_evento(it.indicador.direccion if it.indicador else 1, it.evento.divisa))}</td></tr>"
-        for it in r.agenda[:15] if it.evento.fecha)
+        for it in _agenda_relevante(r)[:15] if it.evento.fecha)
     comp = r.usd.componentes
     paneles = (_lista_senales("Calendario: sorpresas recientes", comp["calendario"].senales)
                + _lista_senales("Macro (FRED): tendencias", comp["macro"].senales)
