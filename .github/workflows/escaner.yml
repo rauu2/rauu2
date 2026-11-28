@@ -20,6 +20,7 @@ concurrency:
 jobs:
   escanear:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -39,6 +40,9 @@ jobs:
           restore-keys: historial-
 
       - name: Ejecutar escáner
+        timeout-minutes: 10
+        env:
+          PYTHONUNBUFFERED: "1"
         run: python -m sentimiento_usd --html site/index.html --json site/datos.json --refresco 1800
 
       - name: Copiar informe PDF

@@ -1,6 +1,8 @@
 """Descarga todas las fuentes y prepara los datos de entrada del análisis."""
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
+
 from . import config
 from .analisis import calendario
 from .analisis.compuesto import DatosEntrada
@@ -41,13 +43,20 @@ def recolectar(usar_investing: bool = True, usar_forexfactory: bool = True,
         codigos = {s.codigo for s in config.SERIES_FRED}
         codigos |= {config.SERIE_VIX, config.SERIE_LIQUIDEZ, config.SERIE_TIPO_REAL,
                     config.SERIE_FED_FUNDS}
-        ok = 0
-        for c in sorted(codigos):
+        def bajar(c):
             try:
-                d.series_fred[c] = fred.obtener(c)
-                ok += 1
+                return c, fred.obtener(c), None
             except Exception as exc:  # noqa: BLE001
-                d.errores.append(f"FRED {c}: {exc}")
+                return c, None, exc
+
+        ok = 0
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for c, serie, exc in pool.map(bajar, sorted(codigos)):
+                if serie is not None:
+                    d.series_fred[c] = serie
+                    ok += 1
+                else:
+                    d.errores.append(f"FRED {c}: {exc}")
         log(f"  {'✓' if ok else '✗'} FRED: {ok}/{len(codigos)} series")
 
     if usar_precios:
