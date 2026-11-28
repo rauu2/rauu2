@@ -11,9 +11,7 @@ on:
       - ".github/workflows/escaner.yml"
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write   # para publicar el informe en la rama gh-pages
 
 concurrency:
   group: escaner
@@ -22,9 +20,6 @@ concurrency:
 jobs:
   escanear:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -49,9 +44,13 @@ jobs:
       - name: Copiar informe PDF
         run: cp docs/informe_metodologias.pdf site/ || true
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # Publica la carpeta site/ en la rama gh-pages (GitHub Pages la sirve como web)
+      - name: Publicar en GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: site
-      - id: despliegue
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
+          force_orphan: true
+          enable_jekyll: false
+          commit_message: "Actualización automática del escáner"

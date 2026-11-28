@@ -48,9 +48,9 @@ El workflow `.github/workflows/escaner.yml` ejecuta el escáner **cada 30 minuto
 y publica el informe en `https://<usuario>.github.io/<repositorio>/` (también `datos.json` y el PDF).
 La página se recarga sola cada 30 minutos.
 
-Activación (una sola vez):
-1. Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
-2. Actions → "Escáner de sentimiento" → **Run workflow** para la primera publicación.
+El informe se publica en la rama `gh-pages`. Si la web no aparece, revisa Settings → Pages →
+Source: *Deploy from a branch* → `gh-pages` / `(root)`. Para forzar una actualización:
+Actions → "Escáner de sentimiento" → **Run workflow**.
 
 Notas: el cron de GitHub puede retrasarse unos minutos; con plan gratuito, Pages requiere repositorio público
 (con GitHub Pro/Team también funciona en privado). Si en una ejecución fallan todas las fuentes, no se publica
