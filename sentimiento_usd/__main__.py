@@ -16,6 +16,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--html", type=Path, default=Path("informe_sentimiento.html"),
                     help="ruta del informe HTML (por defecto informe_sentimiento.html)")
     ap.add_argument("--json", type=Path, help="guardar también el resultado en JSON")
+    ap.add_argument("--refresco", type=int, metavar="SEG",
+                    help="el HTML se recarga solo cada SEG segundos (útil al publicarlo en una web)")
     ap.add_argument("--sin-investing", action="store_true")
     ap.add_argument("--sin-forexfactory", action="store_true")
     ap.add_argument("--sin-noticias", action="store_true")
@@ -36,10 +38,13 @@ def main(argv: list[str] | None = None) -> int:
                            usar_forexfactory=not a.sin_forexfactory,
                            usar_noticias=not a.sin_noticias, usar_macro=not a.sin_macro)
         print()
+        if not datos.eventos and not datos.precios and not datos.series_fred:
+            print("ERROR: no se pudo descargar ninguna fuente; no se genera informe.", file=sys.stderr)
+            return 2   # en la web se mantiene la última versión publicada
 
     res = compuesto.analizar(datos)
     print(reporte.consola(res, a.detalle))
-    reporte.guardar_html(res, a.html)
+    reporte.guardar_html(res, a.html, a.refresco)
     print(f"\nInforme HTML: {a.html.resolve()}")
     if a.json:
         reporte.guardar_json(res, a.json)

@@ -100,6 +100,7 @@ def a_dict(r: Resultado) -> dict:
 
 
 def guardar_json(r: Resultado, ruta: Path) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
     ruta.write_text(json.dumps(a_dict(r), ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -141,7 +142,7 @@ def _lista_senales(titulo: str, senales, n: int = 8) -> str:
     return f"<section class='panel'><h3>{_e(titulo)}</h3><ul class='sig'>{items}</ul></section>"
 
 
-def html_reporte(r: Resultado) -> str:
+def html_reporte(r: Resultado, refresco_seg: int | None = None) -> str:
     pt = r.por_tipo.get("combinado", {})
     tipos = "".join(
         f"<div class='kpi'><div class='k'>{_e(t.capitalize())}</div>"
@@ -165,9 +166,11 @@ def html_reporte(r: Resultado) -> str:
                + _lista_senales("Noticias USD", comp["noticias"].senales)
                + _lista_senales("Noticias oro", r.oro.componentes["noticias"].senales, 5)
                + _lista_senales("Noticias BTC", r.btc.componentes["noticias"].senales, 5))
+    meta_refresco = f'<meta http-equiv="refresh" content="{refresco_seg}">' if refresco_seg else ""
+    nota_refresco = (f" · Se actualiza automáticamente cada {refresco_seg // 60} min" if refresco_seg else "")
     avisos = f"<p class='sub'>Avisos: {_e(' | '.join(r.errores[:8]))}</p>" if r.errores else ""
     return f"""<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{meta_refresco}
 <title>Sentimiento USD · Oro · BTC</title>
 <style>
 :root{{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#68707a;--line:#e3e6ea;--pos:#0f8a5f;--neg:#c2410c;--neu:#a16207}}
@@ -195,7 +198,7 @@ table{{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}}td{{p
 .cols{{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}}.scroll{{overflow-x:auto}}
 </style></head><body><main>
 <h1>Escáner de sentimiento · USD → Oro y Bitcoin</h1>
-<div class="sub">Generado {r.generado:%Y-%m-%d %H:%M} UTC · Puntuación de −1 (muy bajista) a +1 (muy alcista)</div>
+<div class="sub">Generado <time id="gen" datetime="{r.generado.isoformat()}">{r.generado:%Y-%m-%d %H:%M} UTC</time>{nota_refresco} · Puntuación de −1 (muy bajista) a +1 (muy alcista)</div>
 <div class="grid">{_tarjeta(r.usd)}{_tarjeta(r.oro)}{_tarjeta(r.btc)}</div>
 <div class="kpis">{tipos}</div>
 <div class="diag"><b>Diagnóstico anticipados vs rezagados:</b> {_e(r.divergencia)}</div>
@@ -204,8 +207,15 @@ table{{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}}td{{p
 <div class="cols" style="margin-top:16px">{paneles}</div>
 {avisos}
 <p class="sub">Herramienta de apoyo al análisis; no constituye asesoramiento financiero. Umbral de sesgo ±{config.UMBRAL_SESGO}.</p>
-</main></body></html>"""
+</main>
+<script>
+// Muestra la hora de generación en la zona horaria del visitante
+try {{ const t = document.getElementById("gen");
+  t.textContent = new Date(t.getAttribute("datetime")).toLocaleString("es-ES",
+    {{dateStyle: "medium", timeStyle: "short"}}); }} catch (e) {{}}
+</script></body></html>"""
 
 
-def guardar_html(r: Resultado, ruta: Path) -> None:
-    ruta.write_text(html_reporte(r), encoding="utf-8")
+def guardar_html(r: Resultado, ruta: Path, refresco_seg: int | None = None) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    ruta.write_text(html_reporte(r, refresco_seg), encoding="utf-8")

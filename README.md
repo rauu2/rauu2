@@ -42,6 +42,20 @@ python -m sentimiento_usd --sin-investing --sin-noticias
 
 `--demo` usa datos sintéticos (sirve para ver el informe sin internet).
 
+## Web que se actualiza sola (GitHub Pages)
+
+El workflow `.github/workflows/escaner.yml` ejecuta el escáner **cada 30 minutos** en los servidores de GitHub
+y publica el informe en `https://<usuario>.github.io/<repositorio>/` (también `datos.json` y el PDF).
+La página se recarga sola cada 30 minutos.
+
+Activación (una sola vez):
+1. Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
+2. Actions → "Escáner de sentimiento" → **Run workflow** para la primera publicación.
+
+Notas: el cron de GitHub puede retrasarse unos minutos; con plan gratuito, Pages requiere repositorio público
+(con GitHub Pro/Team también funciona en privado). Si en una ejecución fallan todas las fuentes, no se publica
+nada y la web conserva la última versión.
+
 ## Cómo leer la salida
 
 - **Puntuación −1…+1** por activo y sesgo ALCISTA / NEUTRAL / BAJISTA (umbral ±0,20), con el aporte de cada bloque.

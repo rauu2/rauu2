@@ -1,0 +1,57 @@
+# Ejecuta el escáner cada 30 minutos y publica el informe en GitHub Pages.
+name: Escáner de sentimiento
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # cada 30 min (UTC). GitHub puede retrasarlo unos minutos en horas punta.
+  workflow_dispatch:          # botón "Run workflow" para lanzarlo a mano
+  push:
+    paths:
+      - "sentimiento_usd/**"
+      - ".github/workflows/escaner.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: escaner
+  cancel-in-progress: false
+
+jobs:
+  escanear:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # Conserva entre ejecuciones el historial de sorpresas (índice tipo Citi)
+      - name: Restaurar historial
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sentimiento_usd/historial_sorpresas.json
+          key: historial-${{ github.run_id }}
+          restore-keys: historial-
+
+      - name: Ejecutar escáner
+        run: python -m sentimiento_usd --html site/index.html --json site/datos.json --refresco 1800
+
+      - name: Copiar informe PDF
+        run: cp docs/informe_metodologias.pdf site/ || true
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: despliegue
+        uses: actions/deploy-pages@v4
