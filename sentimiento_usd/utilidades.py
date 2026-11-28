@@ -16,7 +16,7 @@ _SUFIJOS = {"k": 1e3, "m": 1e6, "b": 1e9, "t": 1e12}
 
 def descargar(url: str, *, metodo: str = "GET", datos: dict | list | None = None,
               cabeceras: dict | None = None, ttl_min: int | None = None,
-              timeout: tuple[float, float] = (6, 15)) -> str:
+              timeout: tuple[float, float] = (6, 15), limite_total: float = 30) -> str:
     """Descarga texto usando caché en disco (evita saturar las webs y bloqueos)."""
     ttl = config.CACHE_TTL_MINUTOS if ttl_min is None else ttl_min
     clave = hashlib.sha1(f"{metodo}{url}{datos!r}".encode()).hexdigest()
@@ -33,7 +33,7 @@ def descargar(url: str, *, metodo: str = "GET", datos: dict | list | None = None
         trozos = []
         for trozo in resp.iter_content(65536):
             trozos.append(trozo)
-            if time.monotonic() - inicio > 30:
+            if time.monotonic() - inicio > limite_total:
                 raise TimeoutError(f"descarga demasiado lenta: {url}")
         resp._content = b"".join(trozos)
         texto = resp.text

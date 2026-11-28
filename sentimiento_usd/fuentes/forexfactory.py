@@ -15,6 +15,8 @@ from ..modelos import Evento
 from ..utilidades import descargar, parsear_numero
 
 URL_HTML = "https://www.forexfactory.com/calendar?week=this"
+URL_HTML_SIGUIENTE = "https://www.forexfactory.com/calendar?week=next"
+URL_JSON_SIGUIENTE = "https://nfs.faireconomy.media/ff_calendar_nextweek.json"
 URL_JSON = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 
 _IMPACTO = {"high": 3, "medium": 2, "low": 1, "holiday": 0, "non-economic": 0}
@@ -102,16 +104,26 @@ def parsear_html(texto: str) -> list[Evento]:
 
 
 def obtener() -> list[Evento]:
+    eventos = _obtener_semana(URL_HTML, URL_JSON)
+    # La semana siguiente alimenta la agenda (útil sobre todo en fin de semana)
+    try:
+        eventos += _obtener_semana(URL_HTML_SIGUIENTE, URL_JSON_SIGUIENTE)
+    except RuntimeError:
+        pass
+    return eventos
+
+
+def _obtener_semana(url_html: str, url_json: str) -> list[Evento]:
     errores = []
     try:
-        eventos = parsear_html(descargar(URL_HTML))
+        eventos = parsear_html(descargar(url_html))
         if eventos:
             return eventos
         errores.append("HTML sin eventos (¿Cloudflare?)")
     except Exception as exc:  # noqa: BLE001
         errores.append(f"HTML: {exc}")
     try:
-        return parsear_json(descargar(URL_JSON, ttl_min=60))
+        return parsear_json(descargar(url_json, ttl_min=60))
     except Exception as exc:  # noqa: BLE001
         errores.append(f"JSON: {exc}")
     raise RuntimeError("ForexFactory no disponible: " + " | ".join(errores))

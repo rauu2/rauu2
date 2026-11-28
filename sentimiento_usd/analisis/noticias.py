@@ -66,8 +66,18 @@ LEXICO_BTC: list[tuple[str, float]] = [
 ]
 
 
-def puntuar(texto: str, lexico: list[tuple[str, float]]) -> tuple[float, list[str]]:
+# "Canadian dollar", "dólar australiano", "Aussie"... no son el USD
+OTROS_DOLARES = re.compile(
+    r"(?:canadian|australian|aussie|new zealand|nz|kiwi|singapore|hong kong|taiwan|loonie)\s+dollars?"
+    r"|d[oó]lar(?:es)?\s+(?:canadiense|australiano|neozeland[eé]s|de singapur|de hong kong)s?"
+    r"|\b(?:aud|cad|nzd|sgd|hkd)/?usd|usd/?(?:cad|sgd|hkd)", re.I)
+
+
+def puntuar(texto: str, lexico: list[tuple[str, float]], quitar_otros_dolares: bool = False
+            ) -> tuple[float, list[str]]:
     t = texto.lower()
+    if quitar_otros_dolares:
+        t = OTROS_DOLARES.sub(" otra divisa ", t)
     total, coincidencias = 0.0, []
     for patron, peso in lexico:
         if re.search(patron, t):
@@ -85,8 +95,11 @@ def _analizar(noticias: list[Noticia], lexico, nombre: str, filtro=None,
         if filtro is not None and not filtro.search(texto):
             continue
         # el titular pesa el doble que el resumen
-        v_tit, _ = puntuar(n.titulo, lexico)
-        v_res, _ = puntuar(n.resumen, lexico)
+        quitar = lexico is LEXICO_USD
+        if quitar and not CONTEXTO_USD.search(OTROS_DOLARES.sub(" ", texto)):
+            continue
+        v_tit, _ = puntuar(n.titulo, lexico, quitar)
+        v_res, _ = puntuar(n.resumen, lexico, quitar)
         valor = acotar((2 * v_tit + v_res) / 3 if n.resumen else v_tit)
         if abs(valor) < 0.05:
             continue

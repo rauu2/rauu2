@@ -43,6 +43,7 @@ jobs:
         timeout-minutes: 10
         env:
           PYTHONUNBUFFERED: "1"
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}   # opcional, acelera FRED
         run: python -m sentimiento_usd --html site/index.html --json site/datos.json --refresco 1800
 
       - name: Copiar informe PDF

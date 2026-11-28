@@ -121,3 +121,17 @@ def test_pipeline_demo_completo(tmp_path):
     reporte.guardar_json(res, tmp_path / "r.json")
     assert "Escáner" in (tmp_path / "r.html").read_text()
     assert reporte.consola(res)
+
+
+def test_otros_dolares_no_cuentan_como_usd():
+    from sentimiento_usd.fuentes.noticias import Noticia
+    ns = [Noticia("Canadian Dollar draws support from BoC rate hike bets", "", "", AHORA, "t"),
+          Noticia("El dólar canadiense cae en una jornada festiva", "", "", AHORA, "t")]
+    assert not an_not.analizar(ns, AHORA)["USD"].senales
+
+
+def test_fred_api_json():
+    from sentimiento_usd.fuentes import fred
+    s = fred.parsear_api('{"observations":[{"date":"2026-01-01","value":"4.1"},'
+                         '{"date":"2026-02-01","value":"."}]}')
+    assert len(s) == 1 and s.iloc[0] == 4.1
