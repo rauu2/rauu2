@@ -1,0 +1,7 @@
+requests>=2.31
+pandas>=2.0
+numpy>=1.24
+beautifulsoup4>=4.12
+# solo para regenerar el informe PDF y ejecutar los tests
+reportlab>=4.0
+pytest>=7.0
