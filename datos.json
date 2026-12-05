@@ -1,0 +1,613 @@
+{
+  "generado": "2026-12-05T10:11:39.253993+00:00",
+  "usd": {
+    "puntuacion": 0.5691,
+    "sesgo": "ALCISTA",
+    "contribuciones": {
+      "macro": 0.1146,
+      "noticias": 0.0724,
+      "tecnico": 0.3822
+    },
+    "senales": {
+      "calendario": [],
+      "macro": [
+        {
+          "descripcion": "Tipo real 10a (TIPS) (DFII10) sube +0.30 en 20 obs. (último 2.95, 2026-12-03) → USD+",
+          "valor": 0.695,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Diferencial 2a − Fed funds +0.97 pp (+0.24 en 20 sesiones): el mercado descuenta subidas",
+          "valor": 0.663,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "IPC subyacente (CPILFESL) sube +3.11 en 3 obs. (último 339.90, 2026-10-01) → USD+",
+          "valor": 0.956,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Rendimiento Tesoro 2a (DGS2) sube +0.25 en 20 obs. (último 4.86, 2026-12-03) → USD+",
+          "valor": 0.541,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Dólar amplio (Fed) (DTWEXBGS) sube +2.14 en 20 obs. (último 123.99, 2026-11-27) → USD+",
+          "valor": 0.681,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Permisos construcción (PERMIT) baja -136.00 en 3 obs. (último 1297.00, 2026-10-01) → USD-",
+          "valor": -0.762,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Curva 10a-2a (T10Y2Y) baja -0.10 en 20 obs. (último 0.22, 2026-12-04) → USD-",
+          "valor": -0.379,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Inflación esperada 10a (T10YIE) baja -0.15 en 20 obs. (último 2.11, 2026-12-04) → USD-",
+          "valor": -0.668,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Sentimiento Michigan (UMCSENT) baja -7.20 en 3 obs. (último 48.00, 2026-10-01) → USD-",
+          "valor": -0.547,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Peticiones iniciales subsidio (ICSA) baja -10000.00 en 4 obs. (último 181000.00, 2026-11-28) → USD+",
+          "valor": 0.234,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Tasa de desempleo (UNRATE) baja -0.10 en 3 obs. (último 4.00, 2026-11-01) → USD+",
+          "valor": 0.213,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Nóminas no agrícolas (PAYEMS) sube +141.00 en 3 obs. (último 159209.00, 2026-11-01) → USD+",
+          "valor": 0.144,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Producción industrial (INDPRO) sube +0.03 en 3 obs. (último 102.24, 2026-10-01) → neutral",
+          "valor": 0.028,
+          "peso": 0.5,
+          "tipo": "coincidente"
+        }
+      ],
+      "noticias": [
+        {
+          "descripcion": "Dollar climbs on Fed rate hike expectations, safe-haven boost, Money News - AsiaOne.com",
+          "valor": 0.947,
+          "peso": 0.799,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar drops after jobs report - Business Recorder",
+          "valor": -0.762,
+          "peso": 0.772,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Weakens on Disappointing Jobs Data, but Remains on Track for 6th Consecutive Weekly Gain - Sada Elbalad English",
+          "valor": -0.762,
+          "peso": 0.666,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar drops after jobs report but still up for the week - Yahoo Finance",
+          "valor": -0.762,
+          "peso": 0.572,
+          "tipo": ""
+        },
+        {
+          "descripcion": "The dollar falls after the jobs surprise Does the report change the calculations of the Federal Reserve - المتداول العربي",
+          "valor": -0.762,
+          "peso": 0.565,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges - BigGo Finance",
+          "valor": 0.762,
+          "peso": 0.551,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Why softer US payrolls may not derail the US Dollar rally | FXStreet - شبكة تواصل الإخبارية",
+          "valor": 0.762,
+          "peso": 0.542,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion - https://ascendants.in/",
+          "valor": 0.664,
+          "peso": 0.583,
+          "tipo": ""
+        },
+        {
+          "descripcion": "El dólar retrocede tras los datos de empleo de EE.UU., pero suma su sexta semana consecutiva al alza",
+          "valor": -0.762,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
+          "valor": 0.947,
+          "peso": 0.396,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar: Payrolls poised to reinforce Fed rate hike expectations - ING - www.tmgm.com",
+          "valor": 0.664,
+          "peso": 0.547,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide? - FXEmpire",
+          "valor": -0.762,
+          "peso": 0.453,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653? - FXEmpire",
+          "valor": 0.762,
+          "peso": 0.444,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - The Economic Times",
+          "valor": 0.664,
+          "peso": 0.505,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold firm at $3,675 as dollar climbs - Investify",
+          "valor": 0.762,
+          "peso": 0.435,
+          "tipo": ""
+        },
+        {
+          "descripcion": "United States Dollar Index gains ground above 105.00 as US NFP data loom - www.tmgm.com",
+          "valor": 0.762,
+          "peso": 0.433,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar-Yen Holds Firm in Upper 160s as Fed Rate Hike Bets, Bitcoin Plunge Pull in Opposite Directions - BigGo Finance",
+          "valor": 0.947,
+          "peso": 0.346,
+          "tipo": ""
+        },
+        {
+          "descripcion": "United States Dollar Index strengthens above 105.00 ahead of US NFP data - FXStreet",
+          "valor": 0.762,
+          "peso": 0.429,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Canadian Dollar strengthens as Canadian jobs beat forecasts and US payrolls fall - www.tmgm.com",
+          "valor": 0.537,
+          "peso": 0.607,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold rises by 2 million VND/ounce, USD surges ahead of Fed meeting. - Vietnam.vn",
+          "valor": 0.762,
+          "peso": 0.421,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold eases as dollar firms ahead of US payrolls data - Investify",
+          "valor": 0.762,
+          "peso": 0.419,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
+          "valor": 0.947,
+          "peso": 0.332,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold News: Gold Rally Defies Strong Dollar as Bitcoin Tumbles on Security Fears - FXEmpire",
+          "valor": -0.762,
+          "peso": 0.402,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar drops after jobs report but set for weekly gain By Reuters - Investing.com",
+          "valor": -0.762,
+          "peso": 0.399,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161 - BigGo Finance",
+          "valor": 0.664,
+          "peso": 0.438,
+          "tipo": ""
+        },
+        {
+          "descripcion": "U.S. dollar hits 21-month high as traders expect Fed rate hike - Ticker News",
+          "valor": 0.664,
+          "peso": 0.432,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Kitco",
+          "valor": 0.947,
+          "peso": 0.283,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Heads For Sixth Weekly Gain On Fed Rate Hike Bets - BusinessToday Malaysia",
+          "valor": 0.664,
+          "peso": 0.402,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
+          "valor": 0.762,
+          "peso": 0.34,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar: Rate hike expectations persist on robust data - Commerzbank - www.tmgm.com",
+          "valor": 0.885,
+          "peso": 0.269,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains - FXEmpire",
+          "valor": 0.922,
+          "peso": 0.254,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Los rendimientos del Tesoro de EE.UU. caen tras la sorprendente contracción de las nóminas",
+          "valor": -0.462,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet",
+          "valor": 0.716,
+          "peso": 0.301,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar reaches 21-month high at 105.00 as expectations of Fed rate hikes strengthen - www.tmgm.com",
+          "valor": 0.664,
+          "peso": 0.294,
+          "tipo": ""
+        },
+        {
+          "descripcion": "105.00: US Dollar reaches 21-month peak as expectations of a Fed rate hike strengthen - www.tmgm.com",
+          "valor": 0.664,
+          "peso": 0.293,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Euro, British Pound Fall to 20-Month Lows vs. Dollar on Fed Rate Hike Expectations - BigGo Finance",
+          "valor": 0.664,
+          "peso": 0.253,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "DXY 104.90 vs SMA50 102.61 / SMA200 100.33",
+          "valor": 1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: dorado (alcista)",
+          "valor": 1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones +3.3%",
+          "valor": 1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 70: sobrecompra (riesgo de corrección)",
+          "valor": -0.3,
+          "peso": 0.1,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "oro": {
+    "puntuacion": -0.5283,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.1992,
+      "tipos_reales_inverso": -0.1391,
+      "aversion_riesgo": -0.0196,
+      "tecnico": -0.1557,
+      "noticias": -0.0147
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Gold Slips as Dollar Firms; Bitcoin Plunges - Wisevoter",
+          "valor": -0.762,
+          "peso": 0.644,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion - https://ascendants.in/",
+          "valor": -0.762,
+          "peso": 0.583,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
+          "valor": -0.762,
+          "peso": 0.562,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges - BigGo Finance",
+          "valor": -0.762,
+          "peso": 0.551,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Prices Drop Rs 2,800 to Rs 1.25 Lakh/10gm; Silver Steady - Rediff MoneyWiz",
+          "valor": -0.762,
+          "peso": 0.54,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Slides as Dollar Hits 21-Month High - Wisevoter",
+          "valor": -0.762,
+          "peso": 0.49,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold drops over 2% as strong dollar impacts demand ahead of US payrolls - Crypto Briefing",
+          "valor": -0.762,
+          "peso": 0.478,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold drops nearly 6% this week as strong dollar, profit booking weigh on prices - DD News",
+          "valor": -0.762,
+          "peso": 0.478,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - The Star",
+          "valor": -0.762,
+          "peso": 0.464,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold firm at $3,675 as dollar climbs - Investify",
+          "valor": 0.762,
+          "peso": 0.435,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold rises by 2 million VND/ounce, USD surges ahead of Fed meeting. - Vietnam.vn",
+          "valor": 0.762,
+          "peso": 0.421,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold eases as dollar firms ahead of US payrolls data - Investify",
+          "valor": -0.762,
+          "peso": 0.419,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold News: Gold Rally Defies Strong Dollar as Bitcoin Tumbles on Security Fears - FXEmpire",
+          "valor": 0.762,
+          "peso": 0.402,
+          "tipo": ""
+        },
+        {
+          "descripcion": "11% Bitcoin plunge as gold surges and USD reaches fresh 20-month high - www.tmgm.com",
+          "valor": 0.762,
+          "peso": 0.348,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Bitcoin tumbles 11% as gold surges and USD reaches fresh 20-month high - www.tmgm.com",
+          "valor": 0.762,
+          "peso": 0.348,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
+          "valor": 0.762,
+          "peso": 0.34,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold soars as Bitcoin plunges 11%, USD hits new 20-month high | FXStreet - شبكة تواصل الإخبارية",
+          "valor": 0.762,
+          "peso": 0.336,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold soars as Bitcoin plunges 11%, USD hits new 20-month high - FXStreet",
+          "valor": 0.762,
+          "peso": 0.33,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold price today: Gold rate jumps but will Bullion face volatile phase next week? - The Economic Times",
+          "valor": 0.762,
+          "peso": 0.282,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold prices surged 3% in a single day, breaking through the $3,760 mark! The convergence of the Federal Reserve's blackout period and a retreat in the U.S. dollar has created a repair window for gold ahead of the non-farm payrolls report. - Moomoo",
+          "valor": 0.762,
+          "peso": 0.272,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "ORO 3,783.30 vs SMA50 3,983.71 / SMA200 4,383.78",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones -8.0%",
+          "valor": -1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 48",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "btc": {
+    "puntuacion": -0.4772,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.1423,
+      "liquidez": 0.0003,
+      "apetito_riesgo": 0.0294,
+      "tecnico": -0.2982,
+      "noticias": -0.0665
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Gold Slips as Dollar Firms; Bitcoin Plunges - Wisevoter",
+          "valor": -0.762,
+          "peso": 0.644,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold News: Gold Rally Defies Strong Dollar as Bitcoin Tumbles on Security Fears - FXEmpire",
+          "valor": -0.762,
+          "peso": 0.402,
+          "tipo": ""
+        },
+        {
+          "descripcion": "11% Bitcoin plunge as gold surges and USD reaches fresh 20-month high - www.tmgm.com",
+          "valor": -0.762,
+          "peso": 0.348,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Bitcoin tumbles 11% as gold surges and USD reaches fresh 20-month high - www.tmgm.com",
+          "valor": -0.762,
+          "peso": 0.348,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar-Yen Holds Firm in Upper 160s as Fed Rate Hike Bets, Bitcoin Plunge Pull in Opposite Directions - BigGo Finance",
+          "valor": -0.762,
+          "peso": 0.346,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Bitcoin Price Falls With Gold as Dollar Hits 19-Month High - CoinMarketCap",
+          "valor": -0.762,
+          "peso": 0.345,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold soars as Bitcoin plunges 11%, USD hits new 20-month high | FXStreet - شبكة تواصل الإخبارية",
+          "valor": -0.762,
+          "peso": 0.336,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold soars as Bitcoin plunges 11%, USD hits new 20-month high - FXStreet",
+          "valor": -0.762,
+          "peso": 0.33,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "BTC 44,786.36 vs SMA50 69,862.57 / SMA200 70,866.30",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones -31.4%",
+          "valor": -1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 12: sobreventa (posible rebote)",
+          "valor": 0.3,
+          "peso": 0.1,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "indice_sorpresas_usd": 20.0,
+  "por_tipo": {
+    "calendario": {},
+    "macro": {
+      "anticipado": 0.2145097167206283,
+      "coincidente": 0.3353860165687307,
+      "rezagado": 0.5845481647242778
+    },
+    "combinado": {
+      "anticipado": 0.2145097167206283,
+      "coincidente": 0.3353860165687307,
+      "rezagado": 0.5845481647242778
+    }
+  },
+  "divergencia": "Anticipados y rezagados alineados al ALZA: tendencia alcista del USD confirmada.",
+  "correlaciones": {
+    "ORO-DXY": -0.07571720232067822,
+    "BTC-DXY": 0.038577449591905434
+  },
+  "agenda": [],
+  "errores": [
+    "Investing.com: 403 Client Error: Forbidden for url: https://es.investing.com/economic-calendar/Service/getCalendarFilteredData",
+    "https://www.fxstreet.com/rss/news: 403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="1800">
+<title>Sentimiento USD · Oro · BTC</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#68707a;--line:#e3e6ea;--pos:#0f8a5f;--neg:#c2410c;--neu:#a16207}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#171b21;--fg:#e8eaed;--mut:#9aa3ad;--line:#2a3038;--pos:#34d399;--neg:#fb923c;--neu:#facc15}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px}h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mut);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.head{display:flex;justify-content:space-between;align-items:center}h2{margin:0;font-size:18px}h3{margin:0 0 8px;font-size:15px}
+.badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;border:1px solid}
+.alcista{color:var(--pos)}.bajista{color:var(--neg)}.neutral{color:var(--neu)}
+.score{font-size:34px;font-weight:700;margin:6px 0;font-variant-numeric:tabular-nums}
+.gauge{position:relative;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--neg),var(--line) 50%,var(--pos))}
+.gauge .mid{position:absolute;left:50%;top:-3px;width:1px;height:14px;background:var(--mut)}
+.gauge .dot{position:absolute;top:-5px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--fg);border:3px solid var(--card)}
+.gl{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}td{padding:4px 6px;border-top:1px solid var(--line)}
+.num{text-align:right;font-variant-numeric:tabular-nums}.pos{color:var(--pos)}.neg{color:var(--neg)}
+.kpis{display:flex;flex-wrap:wrap;gap:12px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:140px}
+.kpi .k{font-size:12px;color:var(--mut)}.kpi .val{font-size:20px;font-weight:700}
+.diag{background:var(--card);border-left:4px solid var(--neu);padding:12px 16px;border-radius:8px;margin:16px 0}
+.sig{list-style:none;margin:0;padding:0}.sig li{padding:6px 0;border-top:1px solid var(--line);font-size:13px}
+.v{display:inline-block;min-width:46px;font-weight:700;font-variant-numeric:tabular-nums}
+.tag{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.scroll{overflow-x:auto}
+</style></head><body><main>
+<h1>Escáner de sentimiento · USD → Oro y Bitcoin</h1>
+<div class="sub">Generado <time id="gen" datetime="2026-12-05T10:11:39.253993+00:00">2026-12-05 10:11 UTC</time> · Se actualiza automáticamente cada 30 min · Puntuación de −1 (muy bajista) a +1 (muy alcista)</div>
+<div class="grid">
+<section class="card">
+  <div class="head"><h2>USD</h2><span class="badge alcista">ALCISTA</span></div>
+  <div class="score">+0.57</div>
+  <div class="gauge"><div class="mid"></div><div class="dot" style="left:78.5%"></div></div>
+  <div class="gl"><span>Bajista</span><span>Neutral</span><span>Alcista</span></div>
+  <p class='sub'>Precio 104.90 · SMA50 102.61 · SMA200 100.33 · RSI 70 · 20d +3.3%</p>
+  <table><tr><td>Técnico</td><td class='num pos'>+0.38</td></tr><tr><td>Macro FRED</td><td class='num pos'>+0.11</td></tr><tr><td>Noticias</td><td class='num pos'>+0.07</td></tr></table>
+</section>
+<section class="card">
+  <div class="head"><h2>ORO</h2><span class="badge bajista">BAJISTA</span></div>
+  <div class="score">-0.53</div>
+  <div class="gauge"><div class="mid"></div><div class="dot" style="left:23.6%"></div></div>
+  <div class="gl"><span>Bajista</span><span>Neutral</span><span>Alcista</span></div>
+  <p class='sub'>Precio 3,783.30 · SMA50 3,983.71 · SMA200 4,383.78 · RSI 48 · 20d -8.0%</p>
+  <table><tr><td>USD (inverso)</td><td class='num neg'>-0.20</td></tr><tr><td>Técnico</td><td class='num neg'>-0.16</td></tr><tr><td>Tipos reales (inv.)</td><td class='num neg'>-0.14</td></tr><tr><td>Aversión al riesgo</td><td class='num neg'>-0.02</td></tr><tr><td>Noticias</td><td class='num neg'>-0.01</td></tr></table>
+</section>
+<section class="card">
+  <div class="head"><h2>BTC</h2><span class="badge bajista">BAJISTA</span></div>
+  <div class="score">-0.48</div>
+  <div class="gauge"><div class="mid"></div><div class="dot" style="left:26.1%"></div></div>
+  <div class="gl"><span>Bajista</span><span>Neutral</span><span>Alcista</span></div>
+  <p class='sub'>Precio 44,786.36 · SMA50 69,862.57 · SMA200 70,866.30 · RSI 12 · 20d -31.4%</p>
+  <table><tr><td>Técnico</td><td class='num neg'>-0.30</td></tr><tr><td>USD (inverso)</td><td class='num neg'>-0.14</td></tr><tr><td>Noticias</td><td class='num neg'>-0.07</td></tr><tr><td>Apetito de riesgo</td><td class='num pos'>+0.03</td></tr><tr><td>Liquidez Fed</td><td class='num pos'>+0.00</td></tr></table>
+</section></div>
+<div class="kpis"><div class='kpi'><div class='k'>Anticipado</div><div class='val pos'>+0.21</div></div><div class='kpi'><div class='k'>Coincidente</div><div class='val pos'>+0.34</div></div><div class='kpi'><div class='k'>Rezagado</div><div class='val pos'>+0.58</div></div><div class='kpi'><div class='k'>Índice sorpresas USD</div><div class='val pos'>+20.0</div></div><div class='kpi'><div class='k'>Correl. ORO-DXY 60d</div><div class='val'>-0.08</div></div><div class='kpi'><div class='k'>Correl. BTC-DXY 60d</div><div class='val'>+0.04</div></div></div>
+<div class="diag"><b>Diagnóstico anticipados vs rezagados:</b> Anticipados y rezagados alineados al ALZA: tendencia alcista del USD confirmada.</div>
+<section class="panel scroll"><h3>Próximos eventos de riesgo</h3>
+<table><tr class="sub"><td>Fecha (UTC)</td><td>Imp.</td><td>Div.</td><td>Evento</td><td class="num">Previsión</td><td class="num">Anterior</td><td>Implicación</td></tr></table></section>
+<div class="cols" style="margin-top:16px"><section class='panel'><h3>Macro (FRED): tendencias</h3><ul class='sig'><li><span class='v pos'>+0.70</span><span class=tag>anticipado</span> Tipo real 10a (TIPS) (DFII10) sube +0.30 en 20 obs. (último 2.95, 2026-12-03) → USD+</li><li><span class='v pos'>+0.66</span><span class=tag>anticipado</span> Diferencial 2a − Fed funds +0.97 pp (+0.24 en 20 sesiones): el mercado descuenta subidas</li><li><span class='v pos'>+0.96</span><span class=tag>rezagado</span> IPC subyacente (CPILFESL) sube +3.11 en 3 obs. (último 339.90, 2026-10-01) → USD+</li><li><span class='v pos'>+0.54</span><span class=tag>anticipado</span> Rendimiento Tesoro 2a (DGS2) sube +0.25 en 20 obs. (último 4.86, 2026-12-03) → USD+</li><li><span class='v pos'>+0.68</span><span class=tag>coincidente</span> Dólar amplio (Fed) (DTWEXBGS) sube +2.14 en 20 obs. (último 123.99, 2026-11-27) → USD+</li><li><span class='v neg'>-0.76</span><span class=tag>anticipado</span> Permisos construcción (PERMIT) baja -136.00 en 3 obs. (último 1297.00, 2026-10-01) → USD-</li><li><span class='v neg'>-0.38</span><span class=tag>anticipado</span> Curva 10a-2a (T10Y2Y) baja -0.10 en 20 obs. (último 0.22, 2026-12-04) → USD-</li><li><span class='v neg'>-0.67</span><span class=tag>anticipado</span> Inflación esperada 10a (T10YIE) baja -0.15 en 20 obs. (último 2.11, 2026-12-04) → USD-</li></ul></section><section class='panel'><h3>Noticias USD</h3><ul class='sig'><li><span class='v pos'>+0.95</span> Dollar climbs on Fed rate hike expectations, safe-haven boost, Money News - AsiaOne.com</li><li><span class='v neg'>-0.76</span> Dollar drops after jobs report - Business Recorder</li><li><span class='v neg'>-0.76</span> Dollar Weakens on Disappointing Jobs Data, but Remains on Track for 6th Consecutive Weekly Gain - Sada Elbalad English</li><li><span class='v neg'>-0.76</span> Dollar drops after jobs report but still up for the week - Yahoo Finance</li><li><span class='v neg'>-0.76</span> The dollar falls after the jobs surprise Does the report change the calculations of the Federal Reserve - المتداول العربي</li><li><span class='v pos'>+0.76</span> Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges - BigGo Finance</li><li><span class='v pos'>+0.76</span> Why softer US payrolls may not derail the US Dollar rally | FXStreet - شبكة تواصل الإخبارية</li><li><span class='v pos'>+0.66</span> Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion - https://ascendants.in/</li></ul></section><section class='panel'><h3>Noticias oro</h3><ul class='sig'><li><span class='v neg'>-0.76</span> Gold Slips as Dollar Firms; Bitcoin Plunges - Wisevoter</li><li><span class='v neg'>-0.76</span> Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion - https://ascendants.in/</li><li><span class='v neg'>-0.76</span> Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco</li><li><span class='v neg'>-0.76</span> Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges - BigGo Finance</li><li><span class='v neg'>-0.76</span> Gold Prices Drop Rs 2,800 to Rs 1.25 Lakh/10gm; Silver Steady - Rediff MoneyWiz</li></ul></section><section class='panel'><h3>Noticias BTC</h3><ul class='sig'><li><span class='v neg'>-0.76</span> Gold Slips as Dollar Firms; Bitcoin Plunges - Wisevoter</li><li><span class='v neg'>-0.76</span> Gold News: Gold Rally Defies Strong Dollar as Bitcoin Tumbles on Security Fears - FXEmpire</li><li><span class='v neg'>-0.76</span> 11% Bitcoin plunge as gold surges and USD reaches fresh 20-month high - www.tmgm.com</li><li><span class='v neg'>-0.76</span> Bitcoin tumbles 11% as gold surges and USD reaches fresh 20-month high - www.tmgm.com</li><li><span class='v neg'>-0.76</span> Dollar-Yen Holds Firm in Upper 160s as Fed Rate Hike Bets, Bitcoin Plunge Pull in Opposite Directions - BigGo Finance</li></ul></section></div>
+<p class='sub'>Avisos: Investing.com: 403 Client Error: Forbidden for url: https://es.investing.com/economic-calendar/Service/getCalendarFilteredData | https://www.fxstreet.com/rss/news: 403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news</p>
+<p class="sub">Herramienta de apoyo al análisis; no constituye asesoramiento financiero. Umbral de sesgo ±0.2.</p>
+</main>
+<script>
+// Muestra la hora de generación en la zona horaria del visitante
+try { const t = document.getElementById("gen");
+  t.textContent = new Date(t.getAttribute("datetime")).toLocaleString("es-ES",
+    {dateStyle: "medium", timeStyle: "short"}); } catch (e) {}
+</script></body></html>
