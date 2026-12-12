@@ -1,0 +1,697 @@
+{
+  "generado": "2026-12-12T08:35:42.205094+00:00",
+  "usd": {
+    "puntuacion": 0.5231,
+    "sesgo": "ALCISTA",
+    "contribuciones": {
+      "macro": 0.0456,
+      "noticias": 0.1054,
+      "tecnico": 0.3721
+    },
+    "senales": {
+      "calendario": [],
+      "macro": [
+        {
+          "descripcion": "IPC subyacente (CPILFESL) sube +2.97 en 3 obs. (último 340.73, 2026-11-01) → USD+",
+          "valor": 0.949,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Dólar amplio (Fed) (DTWEXBGS) sube +3.19 en 20 obs. (último 124.59, 2026-12-04) → USD+",
+          "valor": 0.844,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Permisos construcción (PERMIT) baja -136.00 en 3 obs. (último 1297.00, 2026-10-01) → USD-",
+          "valor": -0.762,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Curva 10a-2a (T10Y2Y) baja -0.10 en 20 obs. (último 0.14, 2026-12-11) → USD-",
+          "valor": -0.379,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Inflación esperada 10a (T10YIE) baja -0.15 en 20 obs. (último 2.09, 2026-12-11) → USD-",
+          "valor": -0.669,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Sentimiento Michigan (UMCSENT) baja -7.20 en 3 obs. (último 48.00, 2026-10-01) → USD-",
+          "valor": -0.547,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Tasa de desempleo (UNRATE) baja -0.10 en 3 obs. (último 4.00, 2026-11-01) → USD+",
+          "valor": 0.213,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Peticiones iniciales subsidio (ICSA) baja -9000.00 en 4 obs. (último 193000.00, 2026-12-05) → USD+",
+          "valor": 0.211,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Diferencial 2a − Fed funds +0.64 pp (-0.21 en 20 sesiones): el mercado descuenta subidas",
+          "valor": 0.139,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Rendimiento Tesoro 2a (DGS2) sube +0.05 en 20 obs. (último 4.78, 2026-12-10) → USD+",
+          "valor": 0.12,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Nóminas no agrícolas (PAYEMS) sube +141.00 en 3 obs. (último 159209.00, 2026-11-01) → USD+",
+          "valor": 0.144,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Tipo real 10a (TIPS) (DFII10) sube +0.02 en 20 obs. (último 2.80, 2026-12-10) → neutral",
+          "valor": 0.057,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Producción industrial (INDPRO) sube +0.03 en 3 obs. (último 102.24, 2026-10-01) → neutral",
+          "valor": 0.028,
+          "peso": 0.5,
+          "tipo": "coincidente"
+        }
+      ],
+      "noticias": [
+        {
+          "descripcion": "Hawkish Fed Message Triggers Dollar Rally and Market Sell-Off - Demokratis.co.id",
+          "valor": 0.956,
+          "peso": 0.881,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Fed Hawkish Stance Triggers Dollar Rally and Market Sell-Off - Limapagi",
+          "valor": 0.956,
+          "peso": 0.88,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss - Livemint",
+          "valor": -0.922,
+          "peso": 0.679,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss - Reuters",
+          "valor": -0.922,
+          "peso": 0.679,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold price rebounds as oil and US dollar slide - Mining.com.au",
+          "valor": -0.762,
+          "peso": 0.738,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Fed Raises Rates as Dollar Extends Streak and AI Risks Pressure Markets - www.tokenpost.com",
+          "valor": 0.664,
+          "peso": 0.828,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Fed rate hikes limit Singapore dollar gains; US dollar could rise to S$1.31 next year - 联合早报",
+          "valor": 0.947,
+          "peso": 0.544,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold edges higher with US Federal Reserve's hawkish outlook in focus as stronger dollar shifts fund flows - Traders Union",
+          "valor": 0.716,
+          "peso": 0.654,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold slumps as US Dollar rallies on hawkish Federal Reserve - Business Standard",
+          "valor": 0.956,
+          "peso": 0.483,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold and silver rate outlook: US dollar surges as AI trade cracks and technical support breaks; are bullio - The Economic Times",
+          "valor": 0.762,
+          "peso": 0.6,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Forecast: I Remain Bearish as Dollar Strength Caps Gains - FXEmpire",
+          "valor": 0.762,
+          "peso": 0.597,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - CNBC",
+          "valor": -0.922,
+          "peso": 0.477,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Heads for Seventh Weekly Gain After Fed Rate Hike as Tokyo Steps Up Yen Warnings - TipRanks",
+          "valor": 0.664,
+          "peso": 0.661,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar and Gold Outlook 2027: What the Fed Rate Hike and CPI Reveal - VT Markets",
+          "valor": 0.664,
+          "peso": 0.632,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar: Overbought signals leave scope for further DXY gains - ING - www.tmgm.com",
+          "valor": 0.762,
+          "peso": 0.542,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Bitcoin Falls Below $48,000 as Dollar Strengthens After Fed Rate Hike - www.tokenpost.com",
+          "valor": 0.947,
+          "peso": 0.421,
+          "tipo": ""
+        },
+        {
+          "descripcion": "USD/JPY Price Forecast: Pulls back to around 161.00 as US Dollar weakens - www.tmgm.com",
+          "valor": -0.762,
+          "peso": 0.513,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Today, December 11, 2026: Gold Crashes Rs 3,980 as Dollar Strengthens - Flickonclick",
+          "valor": 0.762,
+          "peso": 0.502,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold sinks to $3,675 as dollar firms - Investify",
+          "valor": 0.762,
+          "peso": 0.49,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI - FXEmpire",
+          "valor": 0.762,
+          "peso": 0.487,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Silver Price Forecast: Why Is XAG/USD Holding Below $43.50 Amid a Hawkish Fed Outlook? - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.489,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Stocks slump, dollar jumps as inflation boosts US rate hike bets - KMVU FOX 26 Medford",
+          "valor": 0.947,
+          "peso": 0.367,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold tumbles as US Dollar rallies on hawkish Fed stance - www.tmgm.com",
+          "valor": 0.956,
+          "peso": 0.341,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Market News Today Australia: Gold Falls Below $3,700, US Dollar Surges as Wall Street Tumbles - Mitrade",
+          "valor": 0.762,
+          "peso": 0.427,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report - Kitco",
+          "valor": -0.537,
+          "peso": 0.582,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Ringgit Opens Flat Against US Dollar as Fed Rate Hike Expectations Strengthen Greenback - Vocal",
+          "valor": 0.664,
+          "peso": 0.461,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Stocks, gold and bitcoin fall together as dollar and bonds rise - Quantisnow",
+          "valor": 0.762,
+          "peso": 0.401,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Prices Fall Below $3,700 After Biggest Single-Day Decline Since September as US Rate Hike Bets Rise - Kotak Neo",
+          "valor": 0.664,
+          "peso": 0.454,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Mexican Peso Falls Below Dollar Threshold After Fed Rate Hike - Limapagi",
+          "valor": 0.664,
+          "peso": 0.374,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Mexican Peso Weakens Past 20 Per Dollar After Fed Rate Hike - SuaraGarut.ID",
+          "valor": 0.664,
+          "peso": 0.37,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution - Crypto Briefing",
+          "valor": 0.956,
+          "peso": 0.254,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold plunges as hawkish Fed propels US Dollar higher - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.338,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold plunges as hawkish Fed propels US Dollar higher - FXStreet",
+          "valor": 0.716,
+          "peso": 0.336,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar strengthens after Fed rate hike, yen weakness fuels intervention concerns - Profit by Pakistan Today",
+          "valor": 0.947,
+          "peso": 0.254,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Today: XAU/USD Falls Below $3,700 After Post-CPI Sell-Off - Markets.com",
+          "valor": -0.762,
+          "peso": 0.31,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Australian Dollar falls over 1% amid risk aversion, hawkish Fed outlook - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.329,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Canadian Dollar Falls Below 70 Cents U.S. as Fed Raises Rates Again - Wisevoter",
+          "valor": 0.664,
+          "peso": 0.333,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar Sharply Higher Against Canada's Loonie as Federal Reserve Signals More Rate Hikes - marketscreener.com",
+          "valor": 0.664,
+          "peso": 0.332,
+          "tipo": ""
+        },
+        {
+          "descripcion": "FTSE 100 slides as US Federal Reserve tees up further rate hikes - Ireland Live News",
+          "valor": 0.664,
+          "peso": 0.323,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Index reverses gains after Fed hike. Is the rally running out of steam? - The Financial Express",
+          "valor": 0.762,
+          "peso": 0.274,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Federal Reserve raises rates: What it could mean for Filipinos earning dollars - The Filipino Times",
+          "valor": 0.664,
+          "peso": 0.292,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report - Kitco",
+          "valor": 0.664,
+          "peso": 0.292,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Today Australia: XAU/USD Falls Below US$3,800 After Fed Hike - Mitrade",
+          "valor": -0.762,
+          "peso": 0.254,
+          "tipo": ""
+        },
+        {
+          "descripcion": "CBN faces mounting pressure to boost FX interventions after hawkish Fed hike - Nairametrics",
+          "valor": 0.716,
+          "peso": 0.263,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar: Hawkish Fed fails to sustain gains - MUFG - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.257,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Greenback nears 21-month highs after Fed raises rates - The Business Times",
+          "valor": 0.664,
+          "peso": 0.277,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar hits highest since March 2025 as Fed rate outlook lifts yields; euro, yen slide - The Economic Times",
+          "valor": -0.537,
+          "peso": 0.336,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Silver Price Forecast: Hawkish Fed outlook pushes XAG/USD down towards $45.00 - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.251,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Rupee’s Three-Day Rally Comes To A Halt, Fed Rate Hike Dragging Currency Down To 92.75 Against US Dollar - Free Press Journal",
+          "valor": 0.664,
+          "peso": 0.268,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Ringgit ends lower against US dollar after Fed rate hike - The Malaysian Reserve",
+          "valor": 0.664,
+          "peso": 0.265,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar Nears 21-Month High as Fed Signals Two More Rate Hikes in 2027 - Finance Monthly",
+          "valor": 0.664,
+          "peso": 0.265,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027? - Livemint",
+          "valor": 0.664,
+          "peso": 0.254,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "DXY 105.51 vs SMA50 102.98 / SMA200 100.52",
+          "valor": 1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: dorado (alcista)",
+          "valor": 1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones +2.3%",
+          "valor": 1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 70: sobrecompra (riesgo de corrección)",
+          "valor": -0.3,
+          "peso": 0.1,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "oro": {
+    "puntuacion": -0.3153,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.1831,
+      "tipos_reales_inverso": -0.0114,
+      "aversion_riesgo": 0.0488,
+      "tecnico": -0.1221,
+      "noticias": -0.0475
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Gold Price Today: Gold Rises 1.53% on December 11, 2026 - USA Today",
+          "valor": 0.762,
+          "peso": 0.717,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold rises Rs 264 to Rs 1.58 lakh/10g on weak US dollar - DD News",
+          "valor": 0.762,
+          "peso": 0.66,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold and silver slide as Fed signals tighter monetary policy; investors assess outlook for precious metals - The Indian Awaaz",
+          "valor": -0.762,
+          "peso": 0.654,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold sinks to $3,675 as dollar firms - Investify",
+          "valor": -0.762,
+          "peso": 0.49,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold falls to $3,650 and bitcoin gives up its $50,000 rebound - Antigua News",
+          "valor": -0.762,
+          "peso": 0.471,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold falls Rs 2,500, silver down Rs 5,000. Will bullion fall more? - India Today",
+          "valor": -0.762,
+          "peso": 0.461,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dubai gold prices fall sharply; 24K loses Dh16.75 per gram in 24 hours - Khaleej Times",
+          "valor": -0.762,
+          "peso": 0.457,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Prices Fall Below $3,700 After Biggest Single-Day Decline Since September as US Rate Hike Bets Rise - Kotak Neo",
+          "valor": -0.762,
+          "peso": 0.454,
+          "tipo": ""
+        },
+        {
+          "descripcion": "India Gold price today: Gold declines as FXStreet data points to lower prices - www.tmgm.com",
+          "valor": -0.762,
+          "peso": 0.452,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Market News Today Australia: Gold Falls Below $3,700, US Dollar Surges as Wall Street Tumbles - Mitrade",
+          "valor": -0.762,
+          "peso": 0.427,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold prices fall 2.5 percent as US dollar hits yearly highs - illustrated Daily News",
+          "valor": -0.762,
+          "peso": 0.411,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold heads for weekly loss on firm dollar, Fed tightening outlook - Business Recorder",
+          "valor": 0.664,
+          "peso": 0.47,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Stocks, gold and bitcoin fall together as dollar and bonds rise - Quantisnow",
+          "valor": -0.762,
+          "peso": 0.401,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report - Kitco",
+          "valor": -0.762,
+          "peso": 0.371,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Today: Gold Falls 3.30% on December 10, 2026 - USA Today",
+          "valor": -0.762,
+          "peso": 0.359,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold tumbles as US Dollar rallies on hawkish Fed stance - www.tmgm.com",
+          "valor": -0.762,
+          "peso": 0.341,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold plunges as hawkish Fed propels US Dollar higher - www.tmgm.com",
+          "valor": -0.762,
+          "peso": 0.338,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold plunges as hawkish Fed propels US Dollar higher - FXStreet",
+          "valor": -0.762,
+          "peso": 0.336,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Today: XAU/USD Falls Below $3,700 After Post-CPI Sell-Off - Markets.com",
+          "valor": -0.762,
+          "peso": 0.31,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold slips 1.1% as firm dollar and Fed rate-hike outlook weigh on bullion - PrimeXBT",
+          "valor": -0.762,
+          "peso": 0.293,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report - Kitco",
+          "valor": -0.762,
+          "peso": 0.292,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold drops nearly 6% this week as strong dollar, profit booking weigh on prices - DD News",
+          "valor": -0.762,
+          "peso": 0.258,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Today Australia: XAU/USD Falls Below US$3,800 After Fed Hike - Mitrade",
+          "valor": -0.762,
+          "peso": 0.254,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "ORO 3,743.70 vs SMA50 3,940.01 / SMA200 4,348.63",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones -3.6%",
+          "valor": -1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 45",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "btc": {
+    "puntuacion": -0.5402,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.1308,
+      "liquidez": 0.0015,
+      "apetito_riesgo": -0.0732,
+      "tecnico": -0.2883,
+      "noticias": -0.0494
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Bitcoin Slips to $45,685 as Fed Tightening and a Firming Dollar Test the Year-End Rally Case - BigGo Finance",
+          "valor": -0.762,
+          "peso": 0.749,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Bitcoin Falls Below $48,000 as Dollar Strengthens After Fed Rate Hike - www.tokenpost.com",
+          "valor": -0.762,
+          "peso": 0.421,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Stocks, gold and bitcoin fall together as dollar and bonds rise - Quantisnow",
+          "valor": -0.762,
+          "peso": 0.401,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "BTC 47,436.93 vs SMA50 64,990.85 / SMA200 69,835.10",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones -22.4%",
+          "valor": -1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 32",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "indice_sorpresas_usd": 20.0,
+  "por_tipo": {
+    "calendario": {},
+    "macro": {
+      "anticipado": -0.08529504281869478,
+      "coincidente": 0.40056723339214184,
+      "rezagado": 0.5810989484357261
+    },
+    "combinado": {
+      "anticipado": -0.08529504281869477,
+      "coincidente": 0.40056723339214184,
+      "rezagado": 0.5810989484357261
+    }
+  },
+  "divergencia": "Sin divergencia clara entre anticipados y rezagados (mercado en transición).",
+  "correlaciones": {
+    "ORO-DXY": -0.13089184392401804,
+    "BTC-DXY": -0.11368990003657468
+  },
+  "agenda": [],
+  "errores": [
+    "Investing.com: 403 Client Error: Forbidden for url: https://es.investing.com/economic-calendar/Service/getCalendarFilteredData",
+    "https://www.fxstreet.com/rss/news: 403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
+  ]
+}
