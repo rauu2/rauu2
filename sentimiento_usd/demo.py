@@ -9,9 +9,10 @@ from datetime import datetime, timedelta, timezone
 import numpy as np
 import pandas as pd
 
-from .analisis import calendario
+from .analisis import calendario, youtube as an_youtube
 from .analisis.compuesto import DatosEntrada
 from .fuentes.noticias import Noticia
+from .fuentes.youtube import InfoYouTube, Video
 from .modelos import Evento
 from .utilidades import parsear_numero
 
@@ -109,7 +110,27 @@ def datos_demo(ahora: datetime | None = None) -> DatosEntrada:
     ]
     noticias = [Noticia(t, "", "", ahora + timedelta(hours=h), "demo") for t, h in titulares]
 
+    videos_demo = [
+        ("Canal Oro Pro", "suscripcion", -5, 42000, "ORO HOY: rompe resistencia, objetivo nuevos máximos",
+         "El oro rompe la resistencia de 2.450. Sigo con compras mientras aguante el soporte. Escenario alcista."),
+        ("Gold Daily", "suscripcion", -20, 120000, "XAUUSD analysis: bullish breakout above 2450",
+         "Gold is bullish after the breakout. I am buying dips. Support holds at 2420."),
+        ("Trader Latino", "descubierto", -30, 8000, "XAU/USD: cuidado, posible corrección",
+         "El oro está en sobrecompra. Espero un retroceso hacia 2.380 antes de seguir."),
+        ("Crypto Insight", "suscripcion", -8, 90000, "Bitcoin to the moon? ETF inflows return",
+         "Bitcoin rally continues, ETF inflows are back. Bullish while above 60k."),
+        ("BTC en Español", "descubierto", -50, 15000, "BITCOIN: rompe el soporte, ojo con el desplome",
+         "Bitcoin pierde el soporte de 62.000. Escenario bajista a corto plazo, posibles ventas."),
+    ]
+    videos = [Video(f"demo{i}", f"UCdemo{i}", canal, titulo, desc, ahora + timedelta(hours=h), origen, vistas)
+              for i, (canal, origen, h, vistas, titulo, desc) in enumerate(videos_demo)]
+    info_yt = InfoYouTube(suscripciones=3, canales_seguidos=5, canales_nuevos=[
+        {"canal_id": "UCdemoX", "nombre": "Análisis Oro y BTC (demo)", "apariciones": 4,
+         "primera_vez": ahora.isoformat(), "enlace": "https://www.youtube.com/channel/UCdemoX"}])
+
     return DatosEntrada(eventos=eventos, series_fred=fred, precios=precios,
                         noticias=noticias, historial=historial,
+                        lecturas_youtube=an_youtube.leer_videos(videos), info_youtube=info_yt,
+                        historial_youtube=[{"fecha": (ahora - timedelta(days=3)).isoformat(), "ORO": -0.2, "BTC": 0.1}],
                         errores=["MODO DEMO: datos sintéticos, no reales"])
 

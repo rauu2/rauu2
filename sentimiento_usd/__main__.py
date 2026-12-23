@@ -22,6 +22,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sin-forexfactory", action="store_true")
     ap.add_argument("--sin-noticias", action="store_true")
     ap.add_argument("--sin-macro", action="store_true")
+    ap.add_argument("--sin-youtube", action="store_true")
     ap.add_argument("--detalle", type=int, default=6, help="señales a mostrar por bloque")
     a = ap.parse_args(argv)
 
@@ -36,13 +37,19 @@ def main(argv: list[str] | None = None) -> int:
         print("Descargando datos…")
         datos = recolectar(usar_investing=not a.sin_investing,
                            usar_forexfactory=not a.sin_forexfactory,
-                           usar_noticias=not a.sin_noticias, usar_macro=not a.sin_macro)
+                           usar_noticias=not a.sin_noticias, usar_macro=not a.sin_macro,
+                           usar_youtube=not a.sin_youtube)
         print()
         if not datos.eventos and not datos.precios and not datos.series_fred:
             print("ERROR: no se pudo descargar ninguna fuente; no se genera informe.", file=sys.stderr)
             return 2   # en la web se mantiene la última versión publicada
 
     res = compuesto.analizar(datos)
+    if not a.demo:
+        from .analisis import youtube
+        youtube.guardar_historial(datos.historial_youtube,
+                                  {"ORO": res.oro.componentes["youtube"], "BTC": res.btc.componentes["youtube"]},
+                                  res.generado)
     print(reporte.consola(res, a.detalle))
     reporte.guardar_html(res, a.html, a.refresco)
     print(f"\nInforme HTML: {a.html.resolve()}")

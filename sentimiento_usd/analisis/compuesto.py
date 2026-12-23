@@ -10,7 +10,7 @@ from .. import config
 from ..fuentes.noticias import Noticia
 from ..modelos import Evento, ResultadoComponente, Senal
 from ..utilidades import acotar, etiqueta_sesgo
-from . import calendario, macro, noticias, tecnico
+from . import calendario, macro, noticias, tecnico, youtube
 
 
 @dataclass
@@ -20,6 +20,9 @@ class DatosEntrada:
     precios: dict[str, pd.Series] = field(default_factory=dict)
     noticias: list[Noticia] = field(default_factory=list)
     historial: calendario.Historial = field(default_factory=dict)
+    lecturas_youtube: list[youtube.LecturaVideo] = field(default_factory=list)
+    historial_youtube: list[dict] = field(default_factory=list)
+    info_youtube: object | None = None          # fuentes.youtube.InfoYouTube
     errores: list[str] = field(default_factory=list)
 
 
@@ -46,6 +49,8 @@ class Resultado:
     correlaciones: dict[str, float | None]
     factores: dict[str, Senal | None]
     errores: list[str]
+    youtube: dict[str, youtube.DiagnosticoYouTube] = field(default_factory=dict)
+    info_youtube: object | None = None
 
 
 def _combinar(pesos: dict[str, float], valores: dict[str, float | None]) -> tuple[float, dict[str, float]]:
@@ -87,6 +92,9 @@ def analizar(d: DatosEntrada, ahora: datetime | None = None) -> Resultado:
     comp_mac, tipo_mac = macro.analizar(d.series_fred)
     # --- Noticias ---
     comp_not = noticias.analizar(d.noticias, ahora)
+    # --- YouTube ---
+    comp_yt, diag_yt = youtube.analizar(d.lecturas_youtube, d.historial_youtube, ahora)
+    yt = {a: (c.puntuacion if c.senales else None) for a, c in comp_yt.items()}
     # --- Técnico ---
     tec: dict[str, tecnico.Tecnico] = {}
     for activo, serie in d.precios.items():
@@ -126,9 +134,10 @@ def analizar(d: DatosEntrada, ahora: datetime | None = None) -> Resultado:
         "aversion_riesgo": f_vix.valor if f_vix else None,
         "tecnico": tec["ORO"].puntuacion if "ORO" in tec else None,
         "noticias": comp_not["ORO"].puntuacion if comp_not["ORO"].senales else None,
+        "youtube": yt["ORO"],
     })
     oro = LecturaActivo("ORO", p_oro, etiqueta_sesgo(p_oro), c_oro,
-                        {"noticias": comp_not["ORO"],
+                        {"noticias": comp_not["ORO"], "youtube": comp_yt["ORO"],
                          **({"tecnico": tecnico.a_componente(tec["ORO"])} if "ORO" in tec else {})},
                         tec.get("ORO"))
 
@@ -139,9 +148,10 @@ def analizar(d: DatosEntrada, ahora: datetime | None = None) -> Resultado:
         "apetito_riesgo": -f_vix.valor if f_vix else None,
         "tecnico": tec["BTC"].puntuacion if "BTC" in tec else None,
         "noticias": comp_not["BTC"].puntuacion if comp_not["BTC"].senales else None,
+        "youtube": yt["BTC"],
     })
     btc = LecturaActivo("BTC", p_btc, etiqueta_sesgo(p_btc), c_btc,
-                        {"noticias": comp_not["BTC"],
+                        {"noticias": comp_not["BTC"], "youtube": comp_yt["BTC"],
                          **({"tecnico": tecnico.a_componente(tec["BTC"])} if "BTC" in tec else {})},
                         tec.get("BTC"))
 
@@ -159,4 +169,6 @@ def analizar(d: DatosEntrada, ahora: datetime | None = None) -> Resultado:
         correlaciones=correl,
         factores={"tipos_reales": f_real, "aversion_riesgo": f_vix, "liquidez": f_liq},
         errores=errores,
+        youtube=diag_yt,
+        info_youtube=d.info_youtube,
     )

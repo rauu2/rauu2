@@ -4,14 +4,14 @@ from __future__ import annotations
 from concurrent.futures import ThreadPoolExecutor
 
 from . import config
-from .analisis import calendario
+from .analisis import calendario, youtube as an_youtube
 from .analisis.compuesto import DatosEntrada
-from .fuentes import forexfactory, fred, investing, noticias, precios
+from .fuentes import forexfactory, fred, investing, noticias, precios, youtube
 
 
 def recolectar(usar_investing: bool = True, usar_forexfactory: bool = True,
                usar_noticias: bool = True, usar_macro: bool = True,
-               usar_precios: bool = True, log=print) -> DatosEntrada:
+               usar_precios: bool = True, usar_youtube: bool = True, log=print) -> DatosEntrada:
     d = DatosEntrada()
     listas = []
 
@@ -72,4 +72,19 @@ def recolectar(usar_investing: bool = True, usar_forexfactory: bool = True,
         d.noticias, errs = noticias.obtener(config.FEEDS_NOTICIAS)
         d.errores += errs
         log(f"  {'✓' if d.noticias else '✗'} Noticias: {len(d.noticias)} titulares")
+
+    if usar_youtube:
+        try:
+            videos, d.info_youtube, errs = youtube.obtener(log=log)
+            d.errores += errs
+            for e in errs:
+                log(f"    ✗ {e}")
+            cliente = an_youtube.cliente_ia()
+            d.lecturas_youtube = an_youtube.leer_videos(videos, cliente, d.errores)
+            d.historial_youtube = an_youtube.cargar_historial()
+            ia = sum(l.metodo == "ia" for l in d.lecturas_youtube)
+            log(f"  · YouTube analizado: {ia} con IA (Claude), {len(d.lecturas_youtube) - ia} con léxico")
+        except Exception as exc:  # noqa: BLE001
+            d.errores.append(f"YouTube: {exc}")
+            log(f"  ✗ YouTube: {exc}")
     return d

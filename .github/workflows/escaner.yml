@@ -32,10 +32,13 @@ jobs:
       - run: pip install -r requirements.txt
 
       # Conserva entre ejecuciones el historial de sorpresas (índice tipo Citi)
+      # y el estado de YouTube (canales descubiertos, transcripciones, análisis IA, historial)
       - name: Restaurar historial
         uses: actions/cache@v4
         with:
-          path: ~/.cache/sentimiento_usd/historial_sorpresas.json
+          path: |
+            ~/.cache/sentimiento_usd/historial_sorpresas.json
+            ~/.cache/sentimiento_usd/youtube
           key: historial-${{ github.run_id }}
           restore-keys: historial-
 
@@ -44,6 +47,13 @@ jobs:
         env:
           PYTHONUNBUFFERED: "1"
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}   # opcional, acelera FRED
+          # YouTube (todas opcionales; sin ellas el bloque YouTube no puntúa)
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CANAL_ID: ${{ secrets.YT_CANAL_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # opcional: análisis con Claude
         run: python -m sentimiento_usd --html site/index.html --json site/datos.json --refresco 1800
 
       - name: Copiar informe PDF

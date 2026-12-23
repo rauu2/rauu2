@@ -186,17 +186,59 @@ FEEDS_NOTICIAS = [
 ]
 
 # ---------------------------------------------------------------------------
+# YouTube: vídeos de tus suscripciones y de canales nuevos sobre oro y BTC
+# Credenciales (variables de entorno, ver README):
+#   YT_API_KEY      clave de la YouTube Data API (búsquedas y suscripciones públicas)
+#   YT_CANAL_ID     id de TU canal (UC...), si tus suscripciones son públicas
+#   YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN   alternativa OAuth (suscripciones privadas)
+#   ANTHROPIC_API_KEY   opcional: Claude lee la transcripción en vez del léxico
+# ---------------------------------------------------------------------------
+DIRECTORIO_YOUTUBE = DIRECTORIO_CACHE / "youtube"
+
+# Canales que quieres seguir siempre, aunque no estés suscrito: {"UC...": "Nombre"}
+YOUTUBE_CANALES: dict[str, str] = {}
+
+# Búsquedas para descubrir canales nuevos. Cada una gasta 100 unidades de cuota
+# (la cuota gratuita es de 10.000 al día), por eso solo se repiten cada YOUTUBE_HORAS_BUSQUEDA.
+YOUTUBE_BUSQUEDAS = [
+    "XAUUSD análisis",
+    "oro trading hoy",
+    "gold price forecast",
+    "XAUUSD analysis today",
+    "bitcoin análisis técnico",
+    "bitcoin price prediction",
+]
+YOUTUBE_HORAS_BUSQUEDA = 6
+YOUTUBE_IDIOMAS_TRANSCRIPCION = ["es", "es-419", "es-ES", "es-MX", "en", "en-US", "en-GB"]
+
+# Un canal descubierto pasa a seguirse por RSS cuando ha salido en N vídeos distintos
+YOUTUBE_MIN_APARICIONES = 2
+YOUTUBE_MAX_CANALES_DESCUBIERTOS = 40
+YOUTUBE_MAX_SUSCRIPCIONES = 200
+
+YOUTUBE_DIAS = 7                    # antigüedad máxima de los vídeos analizados
+YOUTUBE_VIDA_MEDIA_HORAS = 48       # un vídeo de hace 2 días pesa la mitad
+YOUTUBE_MAX_TRANSCRIPCIONES = 30    # transcripciones nuevas por ejecución
+YOUTUBE_PESO_ORIGEN = {"suscripcion": 1.0, "fijo": 1.0, "descubierto": 0.6}
+YOUTUBE_CONSENSO_EXTREMO = 0.80     # % de vídeos en el mismo sentido que se considera extremo
+YOUTUBE_MIN_VIDEOS_CONSENSO = 5
+
+# Análisis con Claude (solo si hay ANTHROPIC_API_KEY). Cada vídeo se analiza una vez y se guarda.
+YOUTUBE_MODELO_IA = "claude-opus-5-6"
+YOUTUBE_MAX_ANALISIS_IA = 20        # vídeos nuevos analizados con IA por ejecución
+
+# ---------------------------------------------------------------------------
 # Pesos del modelo compuesto (suman 1 por activo)
 # ---------------------------------------------------------------------------
 PESOS_USD = {"calendario": 0.35, "macro": 0.25, "noticias": 0.15, "tecnico": 0.25}
 
 # Oro: inverso al USD, sensible a tipos reales y refugio ante miedo (VIX)
-PESOS_ORO = {"usd_inverso": 0.35, "tipos_reales_inverso": 0.20,
-             "aversion_riesgo": 0.10, "tecnico": 0.25, "noticias": 0.10}
+PESOS_ORO = {"usd_inverso": 0.32, "tipos_reales_inverso": 0.18,
+             "aversion_riesgo": 0.10, "tecnico": 0.22, "noticias": 0.08, "youtube": 0.10}
 
 # BTC: inverso al USD, muy sensible a liquidez y apetito de riesgo
-PESOS_BTC = {"usd_inverso": 0.25, "liquidez": 0.20,
-             "apetito_riesgo": 0.15, "tecnico": 0.30, "noticias": 0.10}
+PESOS_BTC = {"usd_inverso": 0.22, "liquidez": 0.18,
+             "apetito_riesgo": 0.14, "tecnico": 0.28, "noticias": 0.08, "youtube": 0.10}
 
 # Vida media (días) del peso de un dato ya publicado en el calendario
 VIDA_MEDIA_EVENTO_DIAS = 5
