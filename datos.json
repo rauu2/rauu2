@@ -1,0 +1,397 @@
+{
+  "generado": "2026-12-26T15:36:16.679946+00:00",
+  "usd": {
+    "puntuacion": 0.5834,
+    "sesgo": "ALCISTA",
+    "contribuciones": {
+      "macro": 0.1011,
+      "noticias": 0.1125,
+      "tecnico": 0.3698
+    },
+    "senales": {
+      "calendario": [],
+      "macro": [
+        {
+          "descripcion": "IPC subyacente (CPILFESL) sube +2.97 en 3 obs. (último 340.73, 2026-11-01) → USD+",
+          "valor": 0.949,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Rendimiento Tesoro 2a (DGS2) sube +0.22 en 20 obs. (último 4.85, 2026-12-22) → USD+",
+          "valor": 0.487,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Dólar amplio (Fed) (DTWEXBGS) sube +2.35 en 20 obs. (último 125.88, 2026-12-18) → USD+",
+          "valor": 0.718,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Diferencial 2a − Fed funds +0.71 pp (-0.04 en 20 sesiones): el mercado descuenta subidas",
+          "valor": 0.327,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Permisos construcción (PERMIT) baja -189.00 en 3 obs. (último 1214.00, 2026-11-01) → USD-",
+          "valor": -0.878,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Tipo real 10a (TIPS) (DFII10) sube +0.07 en 20 obs. (último 2.86, 2026-12-22) → USD+",
+          "valor": 0.197,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Peticiones iniciales subsidio (ICSA) baja -10000.00 en 4 obs. (último 181000.00, 2026-12-19) → USD+",
+          "valor": 0.235,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Tasa de desempleo (UNRATE) baja -0.10 en 3 obs. (último 4.00, 2026-11-01) → USD+",
+          "valor": 0.213,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Curva 10a-2a (T10Y2Y) baja -0.05 en 20 obs. (último 0.19, 2026-12-24) → USD-",
+          "valor": -0.197,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Nóminas no agrícolas (PAYEMS) sube +141.00 en 3 obs. (último 159209.00, 2026-11-01) → USD+",
+          "valor": 0.144,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Inflación esperada 10a (T10YIE) sube +0.05 en 20 obs. (último 2.17, 2026-12-24) → USD+",
+          "valor": 0.264,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Producción industrial (INDPRO) sube +0.05 en 3 obs. (último 102.29, 2026-11-01) → neutral",
+          "valor": 0.044,
+          "peso": 0.5,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Sentimiento Michigan (UMCSENT) baja -0.20 en 3 obs. (último 51.50, 2026-11-01) → neutral",
+          "valor": -0.017,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        }
+      ],
+      "noticias": [
+        {
+          "descripcion": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow - theopenpress.in",
+          "valor": 0.664,
+          "peso": 0.956,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold, Silver Prices Down On Weekly Basis Amid Fed Rate Hike Fears - Ommcom News",
+          "valor": 0.664,
+          "peso": 0.902,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold prices today, December 26th, are temporarily dormant, while the US dollar has surged to its strongest level in 4 years. Will there be any volatility ahead? - Vietnam.vn",
+          "valor": 0.762,
+          "peso": 0.704,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears - Forex.com",
+          "valor": 0.716,
+          "peso": 0.695,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years - BigGo Finance",
+          "valor": 0.762,
+          "peso": 0.627,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing - BigGo Finance",
+          "valor": 0.664,
+          "peso": 0.591,
+          "tipo": ""
+        },
+        {
+          "descripcion": "La libra cede terreno mientras el dólar se fortalece antes de los datos de inflación de EE.UU.",
+          "valor": 0.762,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US dollar holds firm near its highest levels in nearly two years - Economies.com",
+          "valor": 0.762,
+          "peso": 0.464,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Year-End FX Review: A Major Reversal in Rate Cut Expectations! The U.S. Dollar Stages a Strong Comeback—Is “American Exceptionalism” Making a Return? - 富途牛牛",
+          "valor": -0.664,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar could jump 7.9% this year… strongest performance since 2022 on Fed rate hike expectations - 재경일보",
+          "valor": 0.947,
+          "peso": 0.344,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
+          "valor": 0.762,
+          "peso": 0.366,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold and Silver Extend Recovery as Dollar Eases: 7 outlets compared - NewsCord",
+          "valor": -0.762,
+          "peso": 0.363,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes - The Financial Express",
+          "valor": 0.664,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
+          "valor": 0.762,
+          "peso": 0.307,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Bitcoin (BTC USD) has fallen between Christmas Eve and New Year’s Eve every year since 2021. What that str - The Economic Times",
+          "valor": -0.762,
+          "peso": 0.286,
+          "tipo": ""
+        },
+        {
+          "descripcion": "AUD/USD Regains 0.6500 as US Dollar Eases From 21-Month High - PrimeXBT",
+          "valor": -0.762,
+          "peso": 0.268,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet",
+          "valor": 0.716,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside - www.tmgm.com",
+          "valor": 0.664,
+          "peso": 0.25,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "DXY 106.06 vs SMA50 103.69 / SMA200 100.85",
+          "valor": 1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: dorado (alcista)",
+          "valor": 1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones +2.3%",
+          "valor": 1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 63",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "oro": {
+    "puntuacion": -0.4158,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.2042,
+      "tipos_reales_inverso": -0.0395,
+      "aversion_riesgo": -0.0645,
+      "tecnico": -0.1096,
+      "noticias": 0.0019
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Gold Prices Plunge 17% in 2026 Trigger Worst Year Since 2013 - Share Talk",
+          "valor": -0.762,
+          "peso": 0.869,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
+          "valor": 0.762,
+          "peso": 0.724,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Falls Over 16% This Year, Biggest Annual Drop in 13 Years, Yet Goldman Sachs and UBS See $4,650–$5,000 an Ounce by 2027 - BigGo Finance",
+          "valor": -0.762,
+          "peso": 0.654,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 - LiveChennai",
+          "valor": -0.762,
+          "peso": 0.597,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Christmas Eve Rally Sees Bitcoin Reclaim $50,000, Gold Climb 1% - TalkMarkets - Howl.link",
+          "valor": 0.762,
+          "peso": 0.338,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold climbs 0.5% but heads for third consecutive weekly loss - Nation Thailand",
+          "valor": 0.762,
+          "peso": 0.326,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold prices today (December 25): Gold surges sharply during Christmas. - Vietnam.vn",
+          "valor": 0.762,
+          "peso": 0.311,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report - Kitco",
+          "valor": 0.762,
+          "peso": 0.289,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet",
+          "valor": 0.762,
+          "peso": 0.25,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "ORO 3,646.70 vs SMA50 3,849.84 / SMA200 4,280.67",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones +3.1%",
+          "valor": 1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 43",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "btc": {
+    "puntuacion": -0.106,
+    "sesgo": "NEUTRAL",
+    "contribuciones": {
+      "usd_inverso": -0.1459,
+      "liquidez": 0.0019,
+      "apetito_riesgo": 0.0967,
+      "tecnico": -0.0456,
+      "noticias": -0.0132
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Bitcoin (BTC USD) has fallen between Christmas Eve and New Year’s Eve every year since 2021. What that str - The Economic Times",
+          "valor": -0.762,
+          "peso": 0.286,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "BTC 49,363.84 vs SMA50 56,076.96 / SMA200 68,384.01",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones +6.4%",
+          "valor": 1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 48",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "indice_sorpresas_usd": 20.0,
+  "por_tipo": {
+    "calendario": {},
+    "macro": {
+      "anticipado": 0.1549533453717507,
+      "coincidente": 0.35369460956983056,
+      "rezagado": 0.5810989484357261
+    },
+    "combinado": {
+      "anticipado": 0.1549533453717507,
+      "coincidente": 0.35369460956983056,
+      "rezagado": 0.5810989484357261
+    }
+  },
+  "divergencia": "Anticipados y rezagados alineados al ALZA: tendencia alcista del USD confirmada.",
+  "correlaciones": {
+    "ORO-DXY": -0.2162325491187265,
+    "BTC-DXY": -0.1608914388108149
+  },
+  "agenda": [],
+  "errores": [
+    "Investing.com: 403 Client Error: Forbidden for url: https://es.investing.com/economic-calendar/Service/getCalendarFilteredData",
+    "https://www.fxstreet.com/rss/news: 403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
+  ]
+}
