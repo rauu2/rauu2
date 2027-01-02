@@ -1,0 +1,391 @@
+{
+  "generado": "2027-01-02T14:45:56.132354+00:00",
+  "usd": {
+    "puntuacion": 0.5709,
+    "sesgo": "ALCISTA",
+    "contribuciones": {
+      "macro": 0.0487,
+      "noticias": 0.1488,
+      "tecnico": 0.3735
+    },
+    "senales": {
+      "calendario": [],
+      "macro": [
+        {
+          "descripcion": "IPC subyacente (CPILFESL) sube +2.97 en 3 obs. (último 340.73, 2026-11-01) → USD+",
+          "valor": 0.952,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Dólar amplio (Fed) (DTWEXBGS) sube +1.27 en 20 obs. (último 125.37, 2026-12-24) → USD+",
+          "valor": 0.453,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Permisos construcción (PERMIT) baja -189.00 en 3 obs. (último 1214.00, 2026-11-01) → USD-",
+          "valor": -0.875,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Tasa de desempleo (UNRATE) baja -0.10 en 3 obs. (último 4.00, 2026-11-01) → USD+",
+          "valor": 0.216,
+          "peso": 1.0,
+          "tipo": "rezagado"
+        },
+        {
+          "descripcion": "Diferencial 2a − Fed funds +0.69 pp (-0.26 en 20 sesiones): el mercado descuenta subidas",
+          "valor": 0.114,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Peticiones iniciales subsidio (ICSA) sube +7000.00 en 4 obs. (último 188000.00, 2026-12-26) → USD-",
+          "valor": -0.166,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Nóminas no agrícolas (PAYEMS) sube +141.00 en 3 obs. (último 159209.00, 2026-11-01) → USD+",
+          "valor": 0.145,
+          "peso": 1.0,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Inflación esperada 10a (T10YIE) sube +0.04 en 20 obs. (último 2.20, 2026-12-31) → USD+",
+          "valor": 0.214,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Tipo real 10a (TIPS) (DFII10) sube +0.02 en 20 obs. (último 2.90, 2026-12-30) → neutral",
+          "valor": 0.057,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Curva 10a-2a (T10Y2Y) sube +0.02 en 20 obs. (último 0.23, 2026-12-31) → neutral",
+          "valor": 0.08,
+          "peso": 1.0,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Rendimiento Tesoro 2a (DGS2) baja -0.01 en 20 obs. (último 4.83, 2026-12-30) → neutral",
+          "valor": -0.024,
+          "peso": 1.5,
+          "tipo": "anticipado"
+        },
+        {
+          "descripcion": "Producción industrial (INDPRO) sube +0.05 en 3 obs. (último 102.29, 2026-11-01) → neutral",
+          "valor": 0.044,
+          "peso": 0.5,
+          "tipo": "coincidente"
+        },
+        {
+          "descripcion": "Sentimiento Michigan (UMCSENT) baja -0.20 en 3 obs. (último 51.50, 2026-11-01) → neutral",
+          "valor": -0.017,
+          "peso": 0.5,
+          "tipo": "anticipado"
+        }
+      ],
+      "noticias": [
+        {
+          "descripcion": "Dollar Surges to 22-Month High, Poised for Strongest Annual Performance Since 2014 - Sada Elbalad English",
+          "valor": 0.762,
+          "peso": 0.565,
+          "tipo": ""
+        },
+        {
+          "descripcion": "La libra cae a mínimos de 52 semanas mientras el dólar sube",
+          "valor": 0.762,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Four-Day Rally Ends Strongly! Dollar Rises Over 9% in 2026, Marking Best Annual Performance Since 2015 - Longbridge",
+          "valor": 0.762,
+          "peso": 0.43,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Edges Toward 20-Month High as AI Rally and Fed Hawkishness Boost Greenback - Vocal",
+          "valor": 0.716,
+          "peso": 0.438,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
+          "valor": 0.537,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Posts Biggest Gain Since 2015 as Won Strengthens 8.5% on Semiconductor Boom - 조선일보",
+          "valor": 0.762,
+          "peso": 0.348,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Posts Biggest Gain in 11 Years as Euro, Yen Weaken; Won Rebounds - news.sbs.co.kr",
+          "valor": 0.762,
+          "peso": 0.337,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Index Rises 9.32%… Largest Annual Gain Since 2015 - 재경일보",
+          "valor": 0.762,
+          "peso": 0.317,
+          "tipo": ""
+        },
+        {
+          "descripcion": "DAX, Gold and Bitcoin forecast: Dollar falls, yields retreat as risk appetite returns - Forex.com",
+          "valor": -0.922,
+          "peso": 0.254,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed - South China Morning Post",
+          "valor": 0.716,
+          "peso": 0.317,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - TradingView",
+          "valor": 0.762,
+          "peso": 0.294,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg",
+          "valor": 0.762,
+          "peso": 0.282,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Dollar Jumps with Crude Prices and T-Note Yields - TradingView",
+          "valor": 0.762,
+          "peso": 0.256,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Canadian Dollar draws limited support from Oil gains as hawkish Fed outlook weighs - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.253,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Hawkish Fed outlook leaves Canadian Dollar struggling to benefit from Oil gains - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.253,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Why is the Canadian Dollar struggling to benefit from Oil gains amid a hawkish Fed outlook? - www.tmgm.com",
+          "valor": 0.716,
+          "peso": 0.253,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Canadian Dollar struggles to capitalize on Oil gains amid hawkish Fed outlook - FXStreet",
+          "valor": 0.716,
+          "peso": 0.252,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations - Vocal",
+          "valor": 0.664,
+          "peso": 0.254,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "DXY 107.44 vs SMA50 104.09 / SMA200 100.99",
+          "valor": 1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: dorado (alcista)",
+          "valor": 1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones +2.5%",
+          "valor": 1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 73: sobrecompra (riesgo de corrección)",
+          "valor": -0.3,
+          "peso": 0.1,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "oro": {
+    "puntuacion": -0.3831,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.1998,
+      "tipos_reales_inverso": -0.0114,
+      "aversion_riesgo": -0.0501,
+      "tecnico": -0.1795,
+      "noticias": 0.0577
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "Gold rises Rs1,600/tola on the first day of 2027 - The Express Tribune",
+          "valor": 0.762,
+          "peso": 0.62,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
+          "valor": 0.762,
+          "peso": 0.5,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold, Silver Prices Rise in 2027 Amid Renewed Buying - Rediff Money",
+          "valor": 0.762,
+          "peso": 0.484,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
+          "valor": 0.762,
+          "peso": 0.447,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2% - FXEmpire",
+          "valor": 0.762,
+          "peso": 0.364,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand - Kitco",
+          "valor": 0.664,
+          "peso": 0.291,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold's Struggles: Ends Year Below Record, Pressure Mounts - Investing News Network",
+          "valor": 0.664,
+          "peso": 0.253,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Gold Price Falls 34% From Record High; Investors Who Bought Annually Since 1980 Recouped Principal in Year 26 - BigGo Finance",
+          "valor": -0.197,
+          "peso": 0.33,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "ORO 3,596.70 vs SMA50 3,802.71 / SMA200 4,251.16",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones -2.3%",
+          "valor": -1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 42",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "btc": {
+    "puntuacion": -0.2677,
+    "sesgo": "BAJISTA",
+    "contribuciones": {
+      "usd_inverso": -0.1427,
+      "liquidez": 0.0047,
+      "apetito_riesgo": 0.0751,
+      "tecnico": -0.1929,
+      "noticias": -0.0119
+    },
+    "senales": {
+      "noticias": [
+        {
+          "descripcion": "DAX, Gold and Bitcoin forecast: Dollar falls, yields retreat as risk appetite returns - Forex.com",
+          "valor": -0.762,
+          "peso": 0.254,
+          "tipo": ""
+        }
+      ],
+      "tecnico": [
+        {
+          "descripcion": "BTC 46,734.41 vs SMA50 52,610.53 / SMA200 67,828.69",
+          "valor": -1.0,
+          "peso": 0.35,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Cruce SMA50/SMA200: de la muerte (bajista)",
+          "valor": -1.0,
+          "peso": 0.4,
+          "tipo": ""
+        },
+        {
+          "descripcion": "Momentum 20 sesiones -1.8%",
+          "valor": -1.0,
+          "peso": 0.25,
+          "tipo": ""
+        },
+        {
+          "descripcion": "RSI14 41",
+          "valor": 0.0,
+          "peso": 0.0,
+          "tipo": ""
+        }
+      ]
+    }
+  },
+  "indice_sorpresas_usd": 20.0,
+  "por_tipo": {
+    "calendario": {},
+    "macro": {
+      "anticipado": -0.025609179152637527,
+      "coincidente": 0.2478434532064265,
+      "rezagado": 0.5839471814379369
+    },
+    "combinado": {
+      "anticipado": -0.02560917915263753,
+      "coincidente": 0.2478434532064265,
+      "rezagado": 0.5839471814379369
+    }
+  },
+  "divergencia": "Sin divergencia clara entre anticipados y rezagados (mercado en transición).",
+  "correlaciones": {
+    "ORO-DXY": -0.21867846472949692,
+    "BTC-DXY": -0.1811023269110349
+  },
+  "agenda": [],
+  "errores": [
+    "Investing.com: 403 Client Error: Forbidden for url: https://es.investing.com/economic-calendar/Service/getCalendarFilteredData",
+    "https://www.fxstreet.com/rss/news: 403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news"
+  ]
+}

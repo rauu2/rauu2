@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="1800">
+<title>Sentimiento USD · Oro · BTC</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#68707a;--line:#e3e6ea;--pos:#0f8a5f;--neg:#c2410c;--neu:#a16207}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#171b21;--fg:#e8eaed;--mut:#9aa3ad;--line:#2a3038;--pos:#34d399;--neg:#fb923c;--neu:#facc15}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px}h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mut);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.head{display:flex;justify-content:space-between;align-items:center}h2{margin:0;font-size:18px}h3{margin:0 0 8px;font-size:15px}
+.badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;border:1px solid}
+.alcista{color:var(--pos)}.bajista{color:var(--neg)}.neutral{color:var(--neu)}
+.score{font-size:34px;font-weight:700;margin:6px 0;font-variant-numeric:tabular-nums}
+.gauge{position:relative;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--neg),var(--line) 50%,var(--pos))}
+.gauge .mid{position:absolute;left:50%;top:-3px;width:1px;height:14px;background:var(--mut)}
+.gauge .dot{position:absolute;top:-5px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--fg);border:3px solid var(--card)}
+.gl{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}td{padding:4px 6px;border-top:1px solid var(--line)}
+.num{text-align:right;font-variant-numeric:tabular-nums}.pos{color:var(--pos)}.neg{color:var(--neg)}
+.kpis{display:flex;flex-wrap:wrap;gap:12px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:140px}
+.kpi .k{font-size:12px;color:var(--mut)}.kpi .val{font-size:20px;font-weight:700}
+.diag{background:var(--card);border-left:4px solid var(--neu);padding:12px 16px;border-radius:8px;margin:16px 0}
+.sig{list-style:none;margin:0;padding:0}.sig li{padding:6px 0;border-top:1px solid var(--line);font-size:13px}
+.v{display:inline-block;min-width:46px;font-weight:700;font-variant-numeric:tabular-nums}
+.tag{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.scroll{overflow-x:auto}
+</style></head><body><main>
+<h1>Escáner de sentimiento · USD → Oro y Bitcoin</h1>
+<div class="sub">Generado <time id="gen" datetime="2027-01-02T14:45:56.132354+00:00">2027-01-02 14:45 UTC</time> · Se actualiza automáticamente cada 30 min · Puntuación de −1 (muy bajista) a +1 (muy alcista)</div>
+<div class="grid">
+<section class="card">
+  <div class="head"><h2>USD</h2><span class="badge alcista">ALCISTA</span></div>
+  <div class="score">+0.57</div>
+  <div class="gauge"><div class="mid"></div><div class="dot" style="left:78.5%"></div></div>
+  <div class="gl"><span>Bajista</span><span>Neutral</span><span>Alcista</span></div>
+  <p class='sub'>Precio 107.44 · SMA50 104.09 · SMA200 100.99 · RSI 73 · 20d +2.5%</p>
+  <table><tr><td>Técnico</td><td class='num pos'>+0.37</td></tr><tr><td>Noticias</td><td class='num pos'>+0.15</td></tr><tr><td>Macro FRED</td><td class='num pos'>+0.05</td></tr></table>
+</section>
+<section class="card">
+  <div class="head"><h2>ORO</h2><span class="badge bajista">BAJISTA</span></div>
+  <div class="score">-0.38</div>
+  <div class="gauge"><div class="mid"></div><div class="dot" style="left:30.8%"></div></div>
+  <div class="gl"><span>Bajista</span><span>Neutral</span><span>Alcista</span></div>
+  <p class='sub'>Precio 3,596.70 · SMA50 3,802.71 · SMA200 4,251.16 · RSI 42 · 20d -2.3%</p>
+  <table><tr><td>USD (inverso)</td><td class='num neg'>-0.20</td></tr><tr><td>Técnico</td><td class='num neg'>-0.18</td></tr><tr><td>Noticias</td><td class='num pos'>+0.06</td></tr><tr><td>Aversión al riesgo</td><td class='num neg'>-0.05</td></tr><tr><td>Tipos reales (inv.)</td><td class='num neg'>-0.01</td></tr></table>
+</section>
+<section class="card">
+  <div class="head"><h2>BTC</h2><span class="badge bajista">BAJISTA</span></div>
+  <div class="score">-0.27</div>
+  <div class="gauge"><div class="mid"></div><div class="dot" style="left:36.6%"></div></div>
+  <div class="gl"><span>Bajista</span><span>Neutral</span><span>Alcista</span></div>
+  <p class='sub'>Precio 46,734.41 · SMA50 52,610.53 · SMA200 67,828.69 · RSI 41 · 20d -1.8%</p>
+  <table><tr><td>Técnico</td><td class='num neg'>-0.19</td></tr><tr><td>USD (inverso)</td><td class='num neg'>-0.14</td></tr><tr><td>Apetito de riesgo</td><td class='num pos'>+0.08</td></tr><tr><td>Noticias</td><td class='num neg'>-0.01</td></tr><tr><td>Liquidez Fed</td><td class='num pos'>+0.00</td></tr></table>
+</section></div>
+<div class="kpis"><div class='kpi'><div class='k'>Anticipado</div><div class='val neg'>-0.03</div></div><div class='kpi'><div class='k'>Coincidente</div><div class='val pos'>+0.25</div></div><div class='kpi'><div class='k'>Rezagado</div><div class='val pos'>+0.58</div></div><div class='kpi'><div class='k'>Índice sorpresas USD</div><div class='val pos'>+20.0</div></div><div class='kpi'><div class='k'>Correl. ORO-DXY 60d</div><div class='val'>-0.22</div></div><div class='kpi'><div class='k'>Correl. BTC-DXY 60d</div><div class='val'>-0.18</div></div></div>
+<div class="diag"><b>Diagnóstico anticipados vs rezagados:</b> Sin divergencia clara entre anticipados y rezagados (mercado en transición).</div>
+<section class="panel scroll"><h3>Próximos eventos de riesgo</h3>
+<table><tr class="sub"><td>Fecha (UTC)</td><td>Imp.</td><td>Div.</td><td>Evento</td><td class="num">Previsión</td><td class="num">Anterior</td><td>Implicación</td></tr></table></section>
+<div class="cols" style="margin-top:16px"><section class='panel'><h3>Macro (FRED): tendencias</h3><ul class='sig'><li><span class='v pos'>+0.95</span><span class=tag>rezagado</span> IPC subyacente (CPILFESL) sube +2.97 en 3 obs. (último 340.73, 2026-11-01) → USD+</li><li><span class='v pos'>+0.45</span><span class=tag>coincidente</span> Dólar amplio (Fed) (DTWEXBGS) sube +1.27 en 20 obs. (último 125.37, 2026-12-24) → USD+</li><li><span class='v neg'>-0.88</span><span class=tag>anticipado</span> Permisos construcción (PERMIT) baja -189.00 en 3 obs. (último 1214.00, 2026-11-01) → USD-</li><li><span class='v pos'>+0.22</span><span class=tag>rezagado</span> Tasa de desempleo (UNRATE) baja -0.10 en 3 obs. (último 4.00, 2026-11-01) → USD+</li><li><span class='v pos'>+0.11</span><span class=tag>anticipado</span> Diferencial 2a − Fed funds +0.69 pp (-0.26 en 20 sesiones): el mercado descuenta subidas</li><li><span class='v neg'>-0.17</span><span class=tag>anticipado</span> Peticiones iniciales subsidio (ICSA) sube +7000.00 en 4 obs. (último 188000.00, 2026-12-26) → USD-</li><li><span class='v pos'>+0.15</span><span class=tag>coincidente</span> Nóminas no agrícolas (PAYEMS) sube +141.00 en 3 obs. (último 159209.00, 2026-11-01) → USD+</li><li><span class='v pos'>+0.21</span><span class=tag>anticipado</span> Inflación esperada 10a (T10YIE) sube +0.04 en 20 obs. (último 2.20, 2026-12-31) → USD+</li></ul></section><section class='panel'><h3>Noticias USD</h3><ul class='sig'><li><span class='v pos'>+0.76</span> Dollar Surges to 22-Month High, Poised for Strongest Annual Performance Since 2014 - Sada Elbalad English</li><li><span class='v pos'>+0.76</span> La libra cae a mínimos de 52 semanas mientras el dólar sube</li><li><span class='v pos'>+0.76</span> Four-Day Rally Ends Strongly! Dollar Rises Over 9% in 2026, Marking Best Annual Performance Since 2015 - Longbridge</li><li><span class='v pos'>+0.72</span> Dollar Edges Toward 20-Month High as AI Rally and Fed Hawkishness Boost Greenback - Vocal</li><li><span class='v pos'>+0.54</span> Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed</li><li><span class='v pos'>+0.76</span> Dollar Posts Biggest Gain Since 2015 as Won Strengthens 8.5% on Semiconductor Boom - 조선일보</li><li><span class='v pos'>+0.76</span> Dollar Posts Biggest Gain in 11 Years as Euro, Yen Weaken; Won Rebounds - news.sbs.co.kr</li><li><span class='v pos'>+0.76</span> Dollar Index Rises 9.32%… Largest Annual Gain Since 2015 - 재경일보</li></ul></section><section class='panel'><h3>Noticias oro</h3><ul class='sig'><li><span class='v pos'>+0.76</span> Gold rises Rs1,600/tola on the first day of 2027 - The Express Tribune</li><li><span class='v pos'>+0.76</span> Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed</li><li><span class='v pos'>+0.76</span> Gold, Silver Prices Rise in 2027 Amid Renewed Buying - Rediff Money</li><li><span class='v pos'>+0.76</span> Will Gold Prices Rise or Fall? US Federal Reserve&#x27;s Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai</li><li><span class='v pos'>+0.76</span> Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2% - FXEmpire</li></ul></section><section class='panel'><h3>Noticias BTC</h3><ul class='sig'><li><span class='v neg'>-0.76</span> DAX, Gold and Bitcoin forecast: Dollar falls, yields retreat as risk appetite returns - Forex.com</li></ul></section></div>
+<p class='sub'>Avisos: Investing.com: 403 Client Error: Forbidden for url: https://es.investing.com/economic-calendar/Service/getCalendarFilteredData | https://www.fxstreet.com/rss/news: 403 Client Error: Forbidden for url: https://www.fxstreet.com/rss/news</p>
+<p class="sub">Herramienta de apoyo al análisis; no constituye asesoramiento financiero. Umbral de sesgo ±0.2.</p>
+</main>
+<script>
+// Muestra la hora de generación en la zona horaria del visitante
+try { const t = document.getElementById("gen");
+  t.textContent = new Date(t.getAttribute("datetime")).toLocaleString("es-ES",
+    {dateStyle: "medium", timeStyle: "short"}); } catch (e) {}
+</script></body></html>
